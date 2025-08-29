@@ -1,0 +1,13 @@
+{
+  "title": "Understanding Pure Substances",
+  "content": "A pure substance has a fixed chemical composition throughout. It can be a mixture of different elements or compounds as long as it is homogeneous.",
+  "markdown_content": "to fill a larger\nchannel as it passes through the blades. Consider a circular\nwindmill with a 7-m-diameter rotor in a 10 m/s wind on a day\nwhen the atmospheric pressure is 100 kPa and the temperature is 20°C. The wind speed behind the windmill is measured at 9 m/s. Determine the diameter of the wind channel\n\ndownstream from the rotor and the power produced by this\nwindmill, presuming that the air is incompressible.\n\n\n**FIGURE P3–104**\n\n\n**3–105** In a hydroelectric power plant, 100 m [3] �s of water flows\nfrom an elevation of 120 m to a turbine, where electric power is\ngenerated. The overall efficiency of the turbine–generator is 80\npercent. Disregarding frictional losses in piping, estimate the\nelectric power output of this plant. _Answer:_ 94.2 MW\n\n\n\n\n\n\n\n\n\n**FIGURE P3–105**\n\n\n**112** **Çengel: Introduction to** **I. Thermodynamics** **3. Energy, Energy Transfer,** © The McGraw−Hill\n\n\n**Thermodynamics and Heat** **and General Energy** Companies, 2008\n\n\n\n**Çengel: Introduction to**\n\n**",
+  "content_type": "concept",
+  "key_concepts": [
+    "Pure substance",
+    "Chemical composition"
+  ],
+  "equations": [],
+  "difficulty_level": "beginner",
+  "estimated_video_duration": 40
+}

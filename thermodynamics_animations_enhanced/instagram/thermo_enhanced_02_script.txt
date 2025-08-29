@@ -1,0 +1,32 @@
+[0:00]
+Hey thermodynamics enthusiasts! Today, we're diving into the fascinating world of - you guessed it - power output in hydraulic turbines. 
+
+[0:10]
+Picture this, a raging river flowing into a hydroelectric dam supplying power for thousands of homes. How do we calculate the power coming from the water's flow and the turbine's efficiency? It's all in the magic of thermodynamics.
+
+[0:20]
+First, remember power is work done over time. For our hydro dam, the work is done by the water's kinetic energy, transferred to the blades of the turbine, then converted into electricity. 
+
+[0:33]
+Now, imagine boiling a pot of water on the stovetop. After a while, you see it bubble and steam rises, right? This is a phase change from liquid to gas. Similarly, when water flows through a dam, there's action, there's movement, and here comes the power - in a controlled manner, though.
+
+[0:50]
+To calculate the power, we need the density of water, gravity, the height of the dam, and the flow rate of the water. Combine these with the turbine's efficiency, and we get the output power.
+
+[1:02]
+Ever filled a water bottle from a fridge dispenser, and noticed how the water flow changes when it's near full? That's exactly like the flow rate of water through a dam - it matters.
+
+[1:14]
+But hold on, the turbine isn't always 100% efficient - think of your fridge running constantly but not getting cold. So, we multiply our formula by the turbine's efficiency to get the actual power output.
+
+[1:27]
+Thermodynamics isn’t just steam engines and fridges – it’s powering our homes, hospitals, and cities. Turn on a light, and you're witnessing the output of a hydroelectric dam. 
+
+[1:37]
+In a nutshell, thermodynamics is all around us - in the boiling pot of water, the fridge dispenser, even a light bulb. And that's the science that makes our world work.
+
+[1:45]
+Until next time, keep your thermodynamics curious, explore more, and remember - you have the power!
+
+[1:52]
+That's all for today. Thanks for joining us in this quick dive into the world of thermodynamics and hydraulic turbines. Stay tuned for more!

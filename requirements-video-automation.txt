@@ -1,0 +1,39 @@
+# Video Automation Pipeline Dependencies
+
+# Core video processing
+opencv-python>=4.8.0
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+
+# Audio processing and transcription
+openai-whisper>=20231117
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Text-to-Speech
+pyttsx3>=2.90
+gTTS>=2.4.0
+pygame>=2.5.0  # For audio playback
+
+# AI and language processing
+openai>=1.0.0
+instructor>=0.4.0
+tiktoken>=0.5.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Manim (already installed)
+manim>=0.18.0
+
+# Utility libraries
+pathlib2>=2.3.7
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+rich>=13.0.0
+
+# Optional: Advanced TTS
+# elevenlabs>=0.2.0  # Premium TTS service
+# azure-cognitiveservices-speech>=1.34.0  # Azure TTS

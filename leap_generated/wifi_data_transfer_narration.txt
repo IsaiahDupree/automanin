@@ -1,0 +1,41 @@
+[Opening Slide - A visual of a WiFi signal]
+
+Narrator: "Imagine being able to send and receive messages through thin air. Thanks to WiFi, that's not just a dream, but a reality that we experience every day. But how exactly does this invisible magic work?"
+
+[Slide 1 - A simple visual of electromagnetic waves]
+
+Narrator: "Let's start with electromagnetic waves. Picture them as invisible ripples spreading out in all directions. These waves carry energy that can be used to transmit information, just like waves on a pond can carry a leaf across the water."
+
+[Pause for visual demonstration of waves spreading out]
+
+Narrator: "WiFi uses a specific range of electromagnetic waves known as radio waves to send and receive data."
+
+[Slide 2 - Packet-based communication]
+
+Narrator: "When we talk about data being sent or received, it's not sent as one large chunk. Instead, it's broken down into smaller pieces known as packets. This process is called packet-based communication. Each packet contains part of the message, along with information about where it's going and where it came from."
+
+[Pause for visual demonstration of packets being sent and received]
+
+Narrator: "Think of it like sending a long letter by chopping it up into postcards, each with their own address and sequence number. That way, even if they arrive in the wrong order, they can be put back together correctly."
+
+[Slide 3 - Router Functionality]
+
+Narrator: "Now, let's talk about our postman in this scenario - the router. The router's job is to make sure each packet gets to its correct destination, whether it's a device in your home or a server on the other side of the world."
+
+[Pause for visual demonstration of a router sending and receiving packets]
+
+Narrator: "The router does this by communicating with other routers and devices, figuring out the best path for each packet, and constantly adjusting to changes in network traffic."
+
+[Slide 4 - Handshaking]
+
+Narrator: "Before a device can start sending or receiving data, it needs to make a connection to the network. This process, known as handshaking, involves a series of back-and-forth communications where the device and router agree on how to talk to each other."
+
+[Pause for visual demonstration of handshaking]
+
+Narrator: "Once the handshake is complete, the device is connected to the network and can start sending and receiving data."
+
+[Closing Slide - WiFi signal]
+
+Narrator: "And that, in a nutshell, is how WiFi data transfer works. From electromagnetic waves to packet communication, from routers to handshaking, it's a fascinating dance of technology that keeps us connected every single day."
+
+[End of Animation]

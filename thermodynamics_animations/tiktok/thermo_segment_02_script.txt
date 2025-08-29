@@ -1,0 +1,28 @@
+[INTRO: 0-10 seconds]
+
+(On-screen: a shot of Hoover dam with rushing water)
+"Okay, listen up folks! Let's talk thermodynamics, specifically - how the Hoover Dam, a spectacular man-made marvel uses water to generate massive power! Get ready for a scientific ride!" 
+
+[11-25 seconds]
+
+(On-screen: a simple, cartoon-like graphic of "Pure substances")
+"So, first off, we need to understand what pure substances are. Imagine a cup of water, or a puff of steam from your kettle, or refrigerants in your A/C. They're all pure substances. They’re single compounds or elements with uniform and invariable chemical compositions."
+
+[26 - 35 seconds]
+
+(On-screen: Animated motion of water behind Hoover Dam)
+"Back to the Hoover Dam. It harnesses the power of water, a pure substance, to generate electricity. But how does it do that? The answer: Hydraulic turbines."
+
+[36 - 50 seconds]
+
+(On-screen: Animation of hydraulic turbines)
+"A hydraulic turbine is a machine that transforms the energy in flowing water into mechanical energy. Then this spins an electrical generator producing electricity. That's pure substances and thermodynamics in action, my friends!"
+
+[51 - 70 seconds]
+
+(On-screen: Diagram representing calculation process)
+"But here's an interesting question: How much water needs to flow through these turbines to generate a specific amount of power?" 
+"The answer lies in the power equation. Power equals force times velocity, or in our case, the weight of water times its flow rate. So if we know the amount of power we need, we can calculate the necessary water flow rate!"
+
+(On-screen: Final image of Hoover Dam)
+"And that, folks, is how you squeeze power out of water with the help of thermodynamics. Keep exploring! Until next time!"

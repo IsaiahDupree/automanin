@@ -1,0 +1,255 @@
+{
+  "chapter_info": {
+    "number": 3,
+    "title": "Properties of Pure Substances",
+    "start_page": 114,
+    "end_page": 161
+  },
+  "total_segments": 18,
+  "segments": [
+    {
+      "title": "Energy, Energy Transfer, and General Energy Analysis",
+      "content": "An introduction to the key concepts of energy, energy transfer, and general energy analysis in thermodynamics.",
+      "content_type": "concept",
+      "key_concepts": [
+        "energy",
+        "energy transfer",
+        "energy analysis"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "Calculating Power in Hydraulic Turbines",
+      "content": "A worked example of how to calculate the power output of a hydroelectric dam's turbines, considering water flow and turbine efficiency.",
+      "content_type": "example",
+      "key_concepts": [
+        "power",
+        "hydraulic turbine",
+        "efficiency"
+      ],
+      "equations": [
+        "Power = Energy/time",
+        "Energy = mass * gravity * height"
+      ],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 90
+    },
+    {
+      "title": "Environmental Impact of Energy Conversion",
+      "content": "Explains how energy conversion processes can impact the environment, notably through the production and release of certain chemicals.",
+      "content_type": "concept",
+      "key_concepts": [
+        "energy conversion",
+        "environmental impact",
+        "air pollution"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 80
+    },
+    {
+      "title": "Greenhouse Effect and Climate Change",
+      "content": "Describes the greenhouse effect, its causes and potential long-term consequences, and ways to mitigate it.",
+      "content_type": "concept",
+      "key_concepts": [
+        "Greenhouse effect",
+        "Climate change",
+        "carbon dioxide"
+      ],
+      "equations": [],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 90
+    },
+    {
+      "title": "Wind Energy and Wind Turbines",
+      "content": "A deeper look into wind energy, its history and current applications, focusing on wind turbines.",
+      "content_type": "concept",
+      "key_concepts": [
+        "Wind energy",
+        "Wind turbines",
+        "History of wind energy",
+        "Wind power generation"
+      ],
+      "equations": [
+        "Power = 0.5 * Air density * Rotor area * Wind speed^3"
+      ],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 90
+    },
+    {
+      "title": "Efficiency Considerations in Home Heating Systems",
+      "content": "A comparison of different home heating systems in terms of their efficiency and cost-effectiveness.",
+      "content_type": "example",
+      "key_concepts": [
+        "Home heating systems",
+        "Efficiency",
+        "cost-effectiveness"
+      ],
+      "equations": [
+        "Efficiency = Useful output / Total input",
+        "Cost = Energy usage * Price per unit"
+      ],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 80
+    },
+    {
+      "title": "Understanding Pure Substances",
+      "content": "A pure substance has a fixed chemical composition throughout. It can be a mixture of different elements or compounds as long as it is homogeneous.",
+      "content_type": "concept",
+      "key_concepts": [
+        "Pure substance",
+        "Chemical composition"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 40
+    },
+    {
+      "title": "Phases of a Pure Substance",
+      "content": "A pure substance can exist in different phases - solid, liquid, and gas. Each phase has a distinct molecular arrangement which is homogeneous throughout.",
+      "content_type": "concept",
+      "key_concepts": [
+        "Phases",
+        "Molecular arrangement"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 50
+    },
+    {
+      "title": "Windmill Energy Calculation",
+      "content": "By knowing the rotor diameter, wind speed and other parameters of a windmill, we can determine the diameter of the wind channel downstream and the power produced by the windmill.",
+      "content_type": "example",
+      "key_concepts": [
+        "Windmill",
+        "Power calculation",
+        "Energy"
+      ],
+      "equations": [
+        "E = 0.5 * m * v^2"
+      ],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 90
+    },
+    {
+      "title": "Calculating the Potential Revenue from a Pump-Turbine System",
+      "content": "By analysing the pump-motor and turbine-generator efficiencies and operation times, we can calculate the potential revenue of the system for a utility company.",
+      "content_type": "example",
+      "key_concepts": [
+        "Pump-turbine system",
+        "Efficiency",
+        "Revenue calculation"
+      ],
+      "equations": [],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 90
+    },
+    {
+      "title": "Molecular Factors in Phases",
+      "content": "Intermolecular bonds are strongest in solids and weakest in gases, because of the distances between molecules. This affects the molecular arrangement of different phases.",
+      "content_type": "concept",
+      "key_concepts": [
+        "Phases",
+        "Molecular arrangement",
+        "Intermolecular bonds"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "Understanding Sulfurous Acid Pollution from Diesel Engines",
+      "content": "Diesel engines emit sulfur in the exhaust, which transforms to sulfurous acid in the environment. By measuring the air intake and sulfur content, we can determine the mass flow rate of sulfur in the exhaust and the pollution level.",
+      "content_type": "example",
+      "key_concepts": [
+        "Diesel engines",
+        "Sulfur emissions",
+        "Sulfurous acid"
+      ],
+      "equations": [],
+      "difficulty_level": "advanced",
+      "estimated_video_duration": 90
+    },
+    {
+      "title": "Phases of Matter and Molecular Behavior",
+      "content": "Discussion on how molecules behave in solid, liquid, and gas phases, and the effect of temperature on intermolecular forces and molecular motion.",
+      "content_type": "concept",
+      "key_concepts": [
+        "solid",
+        "liquid",
+        "gas",
+        "molecular motion",
+        "temperature"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "Phase Changes of Pure Substances",
+      "content": "Explanation of phase change processes of pure substances in real-world scenarios, such as water in boilers and the refrigeration cycle.",
+      "content_type": "concept",
+      "key_concepts": [
+        "phase change",
+        "pure substances",
+        "liquid-vapor equilibrium"
+      ],
+      "equations": [],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "Compressed Liquid and Saturated Liquid Concepts",
+      "content": "Understanding the difference between 'compressed liquid' (not about to vaporize) and 'saturated liquid' (about to vaporize) in the context of a piston-cylinder device.",
+      "content_type": "concept",
+      "key_concepts": [
+        "compressed liquid",
+        "saturated liquid",
+        "piston-cylinder device"
+      ],
+      "equations": [],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "Understanding Saturated Vapor and Superheated Vapor",
+      "content": "Explanation of the concepts of 'saturated vapour' (about to condense) and 'superheated vapour' (not about to condense) in the context of a piston-cylinder device.",
+      "content_type": "concept",
+      "key_concepts": [
+        "saturated vapor",
+        "superheated vapor"
+      ],
+      "equations": [],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "What are Saturation Temperature and Saturation Pressure?",
+      "content": "Explanation of the terms 'saturation temperature' and 'saturation pressure', and their crucial role in phase change process.",
+      "content_type": "concept",
+      "key_concepts": [
+        "saturation temperature",
+        "saturation pressure",
+        "phase change"
+      ],
+      "equations": [],
+      "difficulty_level": "intermediate",
+      "estimated_video_duration": 60
+    },
+    {
+      "title": "Practical Applications of Thermodynamics Concepts",
+      "content": "Discussion on how thermodynamics principles apply to everyday situations like cooking and boiling water at different altitudes.",
+      "content_type": "example",
+      "key_concepts": [
+        "practical applications",
+        "thermodynamics",
+        "phase change"
+      ],
+      "equations": [],
+      "difficulty_level": "beginner",
+      "estimated_video_duration": 60
+    }
+  ]
+}

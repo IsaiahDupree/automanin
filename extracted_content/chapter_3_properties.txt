@@ -1,0 +1,4464 @@
+Chapter 3: Properties of Pure Substances
+================================================================================
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+3. Energy, Energy Transfer, 
+and General Energy 
+Analysis
+109
+© The McGraw−Hill 
+Companies, 2008
+104
+|
+Introduction to Thermodynamics and Heat Transfer
+FIGURE P3–78
+3–79
+The water behind Hoover Dam in Nevada is 206 m
+higher than the Colorado River below it. At what rate must wa-
+ter pass through the hydraulic turbines of this dam to produce
+100 MW of power if the turbines are 100 percent efficient?
+FIGURE P3–79
+Photo by Lynn Betts, USDA Natural Resources Conservation Service
+3–80
+An oil pump is drawing 35 kW of electric power
+while pumping oil with r  860 kg/m3 at a rate of 0.1 m3/s.
+The inlet and outlet diameters of the pipe are 8 cm and 12 cm,
+respectively. If the pressure rise of oil in the pump is mea-
+sured to be 400 kPa and the motor efficiency is 90 percent,
+determine the mechanical efficiency of the pump.
+FIGURE P3–80
+12 cm
+Pump
+ΔP = 400 kPa
+Motor
+35 kW
+8 cm
+0.1 m3/s
+Oil
+1
+2
+45 m
+z1 = 0
+0.03 m3/s
+20 kW
+Pump
+Control surface
+3–81E
+A 73-percent efficient pump with a power input of
+12 hp is pumping water from a lake to a nearby pool at a rate
+of 1.2 ft3/s through a constant-diameter pipe. The free surface
+of the pool is 35 ft above that of the lake. Determine the
+mechanical power used to overcome frictional effects in
+piping.
+Answer: 4.0 hp
+Energy and Environment
+3–82C
+How does energy conversion affect the environ-
+ment? What are the primary chemicals that pollute the air?
+What is the primary source of these pollutants?
+3–83C
+What is smog? What does it consist of? How does
+ground-level ozone form? What are the adverse effects of
+ozone on human health?
+3–84C
+What is acid rain? Why is it called a “rain”? How
+do the acids form in the atmosphere? What are the adverse
+effects of acid rain on the environment?
+3–85C
+What is the greenhouse effect? How does the excess
+CO2 gas in the atmosphere cause the greenhouse effect?
+What are the potential long-term consequences of greenhouse
+effect? How can we combat this problem?
+3–86C
+Why is carbon monoxide a dangerous air pollutant?
+How does it affect human health at low and at high levels?
+3–87E
+A Ford Taurus driven 15,000 miles a year will use
+about 715 gallons of gasoline compared to a Ford Explorer
+that would use 940 gallons. About 19.7 lbm of CO2, which
+causes global warming, is released to the atmosphere when a
+gallon of gasoline is burned. Determine the extra amount of
+CO2 production a man is responsible for during a 5-year
+period if he trades his Taurus for an Explorer.
+3–88
+When a hydrocarbon fuel is burned, almost all of the
+carbon in the fuel burns completely to form CO2 (carbon
+dioxide), which is the principal gas causing the greenhouse
+effect and thus global climate change. On average, 0.59 kg of
+CO2 is produced for each kWh of electricity generated from a
+power plant that burns natural gas. A typical new household
+refrigerator uses about 700 kWh of electricity per year.
+Determine the amount of CO2 production that is due to the
+refrigerators in a city with 200,000 households.
+3–89
+Repeat Prob. 3–88 assuming the electricity is pro-
+duced by a power plant that burns coal. The average produc-
+tion of CO2 in this case is 1.1 kg per kWh.
+3–90E
+Consider a household that uses 11,000 kWh of elec-
+tricity per year and 1500 gallons of fuel oil during a heating
+season. The average amount of CO2 produced is 26.4 lbm/
+gallon of fuel oil and 1.54 lbm/kWh of electricity. If this
+household reduces its oil and electricity usage by 15 percent
+as a result of implementing some energy conservation mea-
+sures, determine the reduction in the amount of CO2 emis-
+sions by that household per year.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+3. Energy, Energy Transfer, 
+and General Energy 
+Analysis
+110
+© The McGraw−Hill 
+Companies, 2008
+Chapter 3
+|
+105
+3–91
+A typical car driven 20,000 km a year emits to the
+atmosphere about 11 kg per year of NOx (nitrogen oxides),
+which cause smog in major population areas. Natural gas
+burned in the furnace emits about 4.3 g of NOx per therm
+(1 therm  105,500 kJ), and the electric power plants emit
+about 7.1 g of NOx per kWh of electricity produced. Consider a
+household that has two cars and consumes 9000 kWh of elec-
+tricity and 1200 therms of natural gas. Determine the amount
+of NOx emission to the atmosphere per year for which this
+household is responsible.
+FIGURE P3–91
+Review Problems
+3–92
+Consider a homeowner who is replacing his 25-year-
+old natural gas furnace that has an efficiency of 55 percent.
+The homeowner is considering a conventional furnace that
+has an efficiency of 82 percent and costs $1600 and a high-
+efficiency furnace that has an efficiency of 95 percent and
+costs $2700. The homeowner would like to buy the high-
+efficiency furnace if the savings from the natural gas pay for
+the additional cost in less than 8 years. If the homeowner
+presently pays $1200 a year for heating, determine if he
+should buy the conventional or high-efficiency model.
+3–93
+Wind energy has been used since 4000 BC to power sail-
+boats, grind grain, pump water for farms, and, more recently,
+generate electricity. In the United States alone, more than
+6 million small windmills, most of them under 5 hp, have
+been used since the 1850s to pump water. Small windmills
+have been used to generate electricity since 1900, but the
+development of modern wind turbines occurred only recently
+in response to the energy crises in the early 1970s. The cost
+of wind power has dropped an order of magnitude from about
+$0.50/kWh in the early 1980s to about $0.05/kWh in
+the mid-1990s, which is about the price of electricity gener-
+ated at coal-fired power plants. Areas with an average wind
+speed of 6 m/s (or 14 mph) are potential sites for economical
+wind power generation. Commercial wind turbines generate
+from 100 kW to 3.2 MW of electric power each at peak
+design conditions. The blade span (or rotor) diameter of the
+3.2 MW wind turbine built by Boeing Engineering is 320 ft
+(97.5 m). The rotation speed of rotors of wind turbines is
+usually under 40 rpm (under 20 rpm for large turbines). Alta-
+mont Pass in California is the world’s largest wind farm with
+15,000 modern wind turbines. This farm and two others in
+11 kg NOx
+per year
+California produced 2.8 billion kWh of electricity in 1991,
+which is enough power to meet the electricity needs of San
+Francisco.
+In 2003, 8133 MW of new wind energy generating
+capacity were installed worldwide, bringing the world’s total
+wind energy capacity to 39,294 MW. The United States, Ger-
+many, Denmark, and Spain account for over 75 percent of cur-
+rent wind energy generating capacity worldwide. Denmark uses
+wind turbines to supply 10 percent of its national electricity.
+Many wind turbines currently in operation have just
+two blades. This is because at tip speeds of 100 to 200 mph,
+the efficiency of the two-bladed turbine approaches the theo-
+retical maximum, and the increase in the efficiency by adding
+a third or fourth blade is so little that they do not justify the
+added cost and weight.
+Consider a wind turbine with an 80-m-diameter rotor
+that is rotating at 20 rpm under steady winds at an average
+velocity of 30 km/h. Assuming the turbine has an efficiency
+of 35 percent (i.e., it converts 35 percent of the kinetic energy
+of the wind to electricity), determine (a) the power produced,
+in kW; (b) the tip speed of the blade, in km/h; and (c) the
+revenue generated by the wind turbine per year if the electric
+power produced is sold to the utility at $0.06/kWh. Take the
+density of air to be 1.20 kg/m3.
+FIGURE P3–93
+© Vol. 57/PhotoDisc
+3–94
+Repeat Prob. 3–93 for an average wind velocity of 
+25 kmh.
+3–95E
+The energy contents, unit costs, and typical conver-
+sion efficiencies of various energy sources for use in water
+heaters are given as follows: 1025 Btuft3, $0.012ft3, and 
+55 percent for natural gas; 138,700 Btugal, $1.15gal, and
+55 percent for heating oil; and 1 kWhkWh, $0.084kWh,
+and 90 percent for electric heaters, respectively. Determine
+the lowest-cost energy source for water heaters.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+3. Energy, Energy Transfer, 
+and General Energy 
+Analysis
+111
+© The McGraw−Hill 
+Companies, 2008
+106
+|
+Introduction to Thermodynamics and Heat Transfer
+3–102E
+Water is pumped from a 200-ft-deep well into a
+100-ft-high storage tank. Determine the power, in kW, that
+would be required to pump 200 gallons per minute.
+3–103
+A grist mill of the 1800s employed a water wheel
+that was 10 m high; 400 liters per minute of water flowed on
+to the wheel near the top. How much power, in kW, could
+this water wheel have produced?
+Answer: 0.654 kW
+3–104
+Windmills slow the air and cause it to fill a larger
+channel as it passes through the blades. Consider a circular
+windmill with a 7-m-diameter rotor in a 10 m/s wind on a day
+when the atmospheric pressure is 100 kPa and the tempera-
+ture is 20°C. The wind speed behind the windmill is mea-
+sured at 9 m/s. Determine the diameter of the wind channel
+downstream from the rotor and the power produced by this
+windmill, presuming that the air is incompressible.
+FIGURE P3–104
+3–105
+In a hydroelectric power plant, 100 m3s of water flows
+from an elevation of 120 m to a turbine, where electric power is
+generated. The overall efficiency of the turbine–generator is 80
+percent. Disregarding frictional losses in piping, estimate the
+electric power output of this plant.
+Answer: 94.2 MW
+FIGURE P3–105
+100 m3/s
+2
+1
+120 m
+Generator
+Turbine
+• turbine–gen = 80%
+Flow channel
+W
+3–96
+A homeowner is considering these heating systems for
+heating his house: Electric resistance heating with $0.09/kWh
+and 1 kWh  3600 kJ, gas heating with $1.24/therm and 
+1 therm  105,500 kJ, and oil heating with $1.25/gal and 1 gal
+of oil  138,500 kJ. Assuming efficiencies of 100 percent for
+the electric furnace and 87 percent for the gas and oil furnaces,
+determine the heating system with the lowest energy cost.
+3–97
+A typical household pays about $1200 a year on
+energy bills, and the U.S. Department of Energy estimates
+that 46 percent of this energy is used for heating and cooling,
+15 percent for heating water, 15 percent for refrigerating and
+freezing, and the remaining 24 percent for lighting, cooking,
+and running other appliances. The heating and cooling costs
+of a poorly insulated house can be reduced by up to 30 per-
+cent by adding adequate insulation. If the cost of insulation is
+$200, determine how long it will take for the insulation to
+pay for itself from the energy it saves.
+3–98
+The U.S. Department of Energy estimates that up to 
+10 percent of the energy use of a house can be saved by caulk-
+ing and weatherstripping doors and windows to reduce air leaks
+at a cost of about $50 for materials for an average home with
+12 windows and 2 doors. Caulking and weatherstripping every
+gas-heated home properly would save enough energy to heat
+about 4 million homes. The savings can be increased by
+installing storm windows. Determine how long it will take for
+the caulking and weatherstripping to pay for itself from the
+energy they save for a house whose annual energy use is 
+$1100.
+3–99
+The force F required to compress a spring a distance
+x is given by F  F0  kx where k is the spring constant and
+F0 is the preload. Determine the work, in kJ, required to com-
+press a spring a distance of 1 cm when its spring constant is
+300 N/cm and the spring is initially compressed by a force of
+100 N.
+3–100
+The force required to expand the gas in a gas spring
+a distance x is given by
+where the constant is determined by the geometry of this de-
+vice and k is determined by the gas used in the device. Such
+a gas spring is arranged to have a constant of 1000 N · m1.3
+and k  1.3. Determine the work, in kJ, required to compress
+this spring from 0.1 m to 0.3 m. Answer: 1.87 kJ
+3–101E
+A man weighing 180 lbf pushes a block weighing
+100 lbf along a horizontal plane. The dynamic coefficient of
+friction between the block and plane is 0.2. Assuming that the
+block is moving at constant speed, calculate the work required
+to move the block a distance of 100 ft considering (a) the
+man and (b) the block as the system. Express your answers in
+both lbf · ft and Btu.
+F  Constant
+x k
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+3. Energy, Energy Transfer, 
+and General Energy 
+Analysis
+112
+© The McGraw−Hill 
+Companies, 2008
+Chapter 3
+|
+107
+3–108
+Leaded gasoline contains lead that ends up in the
+engine exhaust. Lead is a very toxic engine emission. The use
+of leaded gasoline in the United States has been unlawful for
+most vehicles since the 1980s. However, leaded gasoline is
+still used in some parts of the world. Consider a city with
+10,000 cars using leaded gasoline. The gasoline contains 
+0.15 gL of lead and 35 percent of lead is exhausted to the
+environment. Assuming that an average car travels 15,000 km
+per year with a gasoline consumption of 10 L100 km, deter-
+mine the amount of lead put into the atmosphere per year in
+that city.
+Answer: 788 kg
+Design and Essay Problems
+3–109
+An average vehicle puts out nearly 20 lbm of carbon
+dioxide into the atmosphere for every gallon of gasoline it
+burns, and thus one thing we can do to reduce global warm-
+ing is to buy a vehicle with higher fuel economy. A U.S. gov-
+ernment publication states that a vehicle that gets 25 rather
+than 20 miles per gallon will prevent 10 tons of carbon diox-
+ide from being released over the lifetime of the vehicle. Mak-
+ing reasonable assumptions, evaluate if this is a reasonable
+claim or a gross exaggeration.
+3–110
+Solar energy reaching the earth is about 1350 W/m2
+outside the earth’s atmosphere, and 950 W/m2 on earth’s sur-
+face normal to the sun on a clear day. Someone is marketing
+2 m 
+ 3 m photovoltaic cell panels with the claim that a sin-
+gle panel can meet the electricity needs of a house. How do
+you evaluate this claim? Photovoltaic cells have a conversion
+efficiency of about 15 percent.
+3–111
+Find out the prices of heating oil, natural gas, and
+electricity in your area, and determine the cost of each per
+kWh of energy supplied to the house as heat. Go through
+your utility bills and determine how much money you spent
+for heating last January. Also determine how much your Jan-
+uary heating bill would be for each of the heating systems if
+you had the latest and most efficient system installed.
+3–112
+Prepare a report on the heating systems available in
+your area for residential buildings. Discuss the advantages
+and disadvantages of each system and compare their initial
+and operating costs. What are the important factors in the
+selection of a heating system? Give some guidelines. Identify
+the conditions under which each heating system would be the
+best choice in your area.
+3–113
+The performance of a device is defined as the ratio
+of the desired output to the required input, and this definition
+can be extended to nontechnical fields. For example, your
+performance in this course can be viewed as the grade you
+earn relative to the effort you put in. If you have been invest-
+ing a lot of time in this course and your grades do not reflect
+it, you are performing poorly. In that case, perhaps you
+should try to find out the underlying cause and how to correct
+the problem. Give three other definitions of performance
+from nontechnical fields and discuss them.
+3–106
+The demand for electric power is usually much
+higher during the day than it is at night, and utility companies
+often sell power at night at much lower prices to encourage
+consumers to use the available power generation capacity and
+to avoid building new expensive power plants that will be
+used only a short time during peak periods. Utilities are also
+willing to purchase power produced during the day from pri-
+vate parties at a high price.
+Suppose a utility company is selling electric power for
+$0.03kWh at night and is willing to pay $0.08kWh for
+power produced during the day. To take advantage of this
+opportunity, an entrepreneur is considering building a large
+reservoir 40 m above the lake level, pumping water from the
+lake to the reservoir at night using cheap power, and letting
+the water flow from the reservoir back to the lake during the
+day, producing power as the pump–motor operates as a 
+turbine–generator during reverse flow. Preliminary analysis
+shows that a water flow rate of 2 m3/s can be used in either
+direction. The combined pump–motor and turbine–generator
+efficiencies are expected to be 75 percent each. Disregarding
+the frictional losses in piping and assuming the system oper-
+ates for 10 h each in the pump and turbine modes during a
+typical day, determine the potential revenue this pump–turbine
+system can generate per year.
+FIGURE P3–106
+3–107
+A diesel engine with an engine volume of 4.0 L and
+an engine speed of 2500 rpm operates on an air–fuel ratio of
+18 kg air/kg fuel. The engine uses light diesel fuel that con-
+tains 750 ppm (parts per million) of sulfur by mass. All of
+this sulfur is exhausted to the environment where the sulfur is
+converted to sulfurous acid (H2SO3). If the rate of the air
+entering the engine is 336 kg/h, determine the mass flow rate
+of sulfur in the exhaust. Also, determine the mass flow rate of
+sulfurous acid added to the environment if for each kmol of
+sulfur in the exhaust, one kmol sulfurous acid will be added
+to the environment.
+40 m
+Pump–
+turbine
+Reservoir
+Lake
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+3. Energy, Energy Transfer, 
+and General Energy 
+Analysis
+113
+© The McGraw−Hill 
+Companies, 2008
+108
+|
+Introduction to Thermodynamics and Heat Transfer
+3–114
+Some engineers have suggested that air compressed
+into tanks can be used to propel personal transportation vehi-
+cles. Current compressed-air tank technology permits us to
+compress and safely hold air at up to 4000 psia. Tanks made
+of composite materials require about 10 lbm of construction
+materials for each 1 ft3 of stored gas. Approximately 0.01 hp
+is required per pound of vehicle weight to move a vehicle at
+a speed of 30 miles per hour. What is the maximum range
+that this vehicle can have? Account for the weight of the
+tanks only and assume perfect conversion of the energy in the
+compressed air.
+3–115
+Pressure changes across atmospheric weather fronts
+are typically a few centimeters of mercury, while the temper-
+ature changes are typically 2-20°C. Develop a plot of front
+pressure change versus front temperature change that will
+cause a maximum wind velocity of 10 m/s or more.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+114
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+PROPERTIES OF PURE SUBSTANCES
+|
+109
+W
+e start this chapter with the introduction of the con-
+cept of a pure substance and a discussion of the
+physics of phase-change processes. We then illus-
+trate the various property diagrams and P-v-T surfaces of
+pure substances. After demonstrating the use of the property
+tables, the hypothetical substance ideal gas and the ideal-gas
+equation of state are discussed. The compressibility factor,
+which accounts for the deviation of real gases from ideal-gas
+behavior, is introduced, and some of the best-known equa-
+tions of state such as the van der Waals, Beattie-Bridgeman,
+and Benedict-Webb-Rubin equations are presented.
+Objectives
+The objectives of this chapter are to:
+• Introduce the concept of a pure substance.
+• Discuss the physics of phase-change processes.
+• Illustrate the P-v, T-v, and P-T property diagrams and P-v-T
+surfaces of pure substances.
+• Demonstrate the procedures for determining
+thermodynamic properties of pure substances from tables
+of property data.
+• Describe the hypothetical substance “ideal gas” and the
+ideal-gas equation of state.
+• Apply the ideal-gas equation of state in the solution of
+typical problems.
+• Introduce the compressibility factor, which accounts for the
+deviation of real gases from ideal-gas behavior.
+• Present some of the most widely used equations of state.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+115
+© The McGraw−Hill 
+Companies, 2008
+4–1
+■PURE SUBSTANCE
+A substance that has a fixed chemical composition throughout is called a
+pure substance. Water, nitrogen, helium, and carbon dioxide, for example,
+are all pure substances.
+A pure substance does not have to be of a single chemical element or
+compound, however. A mixture of various chemical elements or compounds
+also qualifies as a pure substance as long as the mixture is homogeneous.
+Air, for example, is a mixture of several gases, but it is often considered to
+be a pure substance because it has a uniform chemical composition
+(Fig. 4–1). However, a mixture of oil and water is not a pure substance.
+Since oil is not soluble in water, it collects on top of the water, forming two
+chemically dissimilar regions.
+A mixture of two or more phases of a pure substance is still a pure sub-
+stance as long as the chemical composition of all phases is the same
+(Fig. 4–2). A mixture of ice and liquid water, for example, is a pure sub-
+stance because both phases have the same chemical composition. A mixture
+of liquid air and gaseous air, however, is not a pure substance since the
+composition of liquid air is different from the composition of gaseous air,
+and thus the mixture is no longer chemically homogeneous. This is due
+to different components in air condensing at different temperatures at a
+specified pressure.
+4–2
+■PHASES OF A PURE SUBSTANCE
+We all know from experience that substances exist in different phases. At
+room temperature and pressure, copper is a solid, mercury is a liquid, and
+nitrogen is a gas. Under different conditions, each may appear in a different
+phase. Even though there are three principal phases—solid, liquid, and
+gas—a substance may have several phases within a principal phase, each
+with a different molecular structure. Carbon, for example, may exist as
+graphite or diamond in the solid phase. Helium has two liquid phases; iron
+has three solid phases. Ice may exist at seven different phases at high pres-
+sures. A phase is identified as having a distinct molecular arrangement that
+is homogeneous throughout and separated from the others by easily identifi-
+able boundary surfaces. The two phases of H2O in iced water (solid and liq-
+uid) represent a good example of this.
+When studying phases or phase changes in thermodynamics, one does not
+need to be concerned with the molecular structure and behavior of different
+phases. However, it is very helpful to have some understanding of the mo-
+lecular phenomena involved in each phase, and a brief discussion of phase
+transformations follows.
+Intermolecular bonds are strongest in solids and weakest in gases. One
+reason is that molecules in solids are closely packed together, whereas in
+gases they are separated by relatively large distances.
+The molecules in a solid are arranged in a three-dimensional pattern (lat-
+tice) that is repeated throughout (Fig. 4–3). Because of the small distances
+between molecules in a solid, the attractive forces of molecules on each
+other are large and keep the molecules at fixed positions (Fig. 4–4). Note
+that the attractive forces between molecules turn to repulsive forces as the
+110
+|
+Introduction to Thermodynamics and Heat Transfer
+N2
+AIR
+FIGURE 4–1
+Nitrogen and gaseous air are pure
+substances.
+VAPOR
+LIQUID
+LIQUID
+(a) H2O
+(b) AIR
+VAPOR
+FIGURE 4–2
+A mixture of liquid and gaseous water
+is a pure substance, but a mixture of
+liquid and gaseous air is not.
+FIGURE 4–3
+The molecules in a solid are kept at
+their positions by the large springlike
+intermolecular forces.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+116
+© The McGraw−Hill 
+Companies, 2008
+distance between the molecules approaches zero, thus preventing the mole-
+cules from piling up on top of each other. Even though the molecules in a
+solid cannot move relative to each other, they continually oscillate about
+their equilibrium positions. The velocity of the molecules during these oscil-
+lations depends on the temperature. At sufficiently high temperatures, the
+velocity (and thus the momentum) of the molecules may reach a point
+where the intermolecular forces are partially overcome and groups of mole-
+cules break away (Fig. 4–5). This is the beginning of the melting process.
+The molecular spacing in the liquid phase is not much different from that
+of the solid phase, except the molecules are no longer at fixed positions rel-
+ative to each other and they can rotate and translate freely. In a liquid, the
+intermolecular forces are weaker relative to solids, but still relatively strong
+compared with gases. The distances between molecules generally experi-
+ence a slight increase as a solid turns liquid, with water being a notable
+exception.
+In the gas phase, the molecules are far apart from each other, and a
+molecular order is nonexistent. Gas molecules move about at random, con-
+tinually colliding with each other and the walls of the container they are in.
+Particularly at low densities, the intermolecular forces are very small, and
+collisions are the only mode of interaction between the molecules. Mole-
+cules in the gas phase are at a considerably higher energy level than they are
+in the liquid or solid phases. Therefore, the gas must release a large amount
+of its energy before it can condense or freeze.
+4–3
+■PHASE-CHANGE PROCESSES
+OF PURE SUBSTANCES
+There are many practical situations where two phases of a pure substance
+coexist in equilibrium. Water exists as a mixture of liquid and vapor in the
+boiler and the condenser of a steam power plant. The refrigerant turns from
+liquid to vapor in the freezer of a refrigerator. Even though many home
+owners consider the freezing of water in underground pipes as the most
+Chapter 4
+|
+111
+FIGURE 4–4
+In a solid, the attractive and repulsive
+forces between the molecules tend to
+maintain them at relatively constant
+distances from each other.
+© Reprinted with special permission of King
+Features Syndicate.
+(a)
+(b)
+(c)
+FIGURE 4–5
+The arrangement of atoms in different phases: (a) molecules are at relatively fixed positions in a solid,
+(b) groups of molecules move about each other in the liquid phase, and (c) molecules move about at random
+in the gas phase.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+117
+© The McGraw−Hill 
+Companies, 2008
+important phase-change process, attention in this section is focused on the
+liquid and vapor phases and their mixture. As a familiar substance, water is
+used to demonstrate the basic principles involved. Remember, however, that
+all pure substances exhibit the same general behavior.
+Compressed Liquid and Saturated Liquid
+Consider an ideal frictionless piston–cylinder device containing liquid water
+at 20°C and 1 atm pressure (state 1, Fig. 4–6). Under these conditions, water
+exists in the liquid phase, and it is called a compressed liquid, or a sub-
+cooled liquid, meaning that it is not about to vaporize. Heat is now trans-
+ferred to the water until its temperature rises to, say, 40°C. As the
+temperature rises, the liquid water expands slightly, and so its specific vol-
+ume increases. To accommodate this expansion, the piston moves up
+slightly. The pressure in the cylinder remains constant at 1 atm during this
+process since it depends on the outside barometric pressure and the weight
+of the piston, both of which are constant. Water is still a compressed liquid
+at this state since it has not started to vaporize.
+As more heat is transferred, the temperature keeps rising until it reaches
+100°C (state 2, Fig. 4–7). At this point water is still a liquid, but any further
+heat addition would cause some of the liquid to vaporize. That is, a phase-
+change process from liquid to vapor is about to take place. A liquid
+that is about to vaporize is called a saturated liquid. Therefore, state 2 is a
+saturated liquid state.
+Saturated Vapor and Superheated Vapor
+Once boiling starts, the temperature stops rising until the liquid is com-
+pletely vaporized. That is, the temperature remains constant during the
+entire phase-change process if the pressure is held constant. This can easily
+be verified by placing a thermometer into boiling pure water on top of a
+stove. At sea level (P  1 atm), the thermometer will always read 100°C if
+the pan is uncovered or covered with a light lid. During a boiling process,
+the only change we observe is a large increase in the volume and a steady
+decline in the liquid level as a result of more liquid turning to vapor.
+Midway about the vaporization line (state 3, Fig. 4–8), the cylinder con-
+tains equal amounts of liquid and vapor. As we continue transferring heat,
+the vaporization process continues until the last drop of liquid is vaporized
+(state 4, Fig. 4–9). At this point, the entire cylinder is filled with vapor that
+is on the borderline of the liquid phase. Any heat loss from this vapor would
+cause some of the vapor to condense (phase change from vapor to liquid). A
+vapor that is about to condense is called a saturated vapor. Therefore, state
+4 is a saturated vapor state. A substance at states between 2 and 4 is referred
+to as a saturated liquid–vapor mixture since the liquid and vapor phases
+coexist in equilibrium at these states.
+Once the phase-change process is completed, we are back to a single-
+phase region again (this time vapor), and further transfer of heat results in
+an increase in both the temperature and the specific volume (Fig. 4–10). At
+state 5, the temperature of the vapor is, let us say, 300°C; and if we transfer
+some heat from the vapor, the temperature may drop somewhat but no con-
+densation takes place as long as the temperature remains above 100°C (for
+112
+|
+Introduction to Thermodynamics and Heat Transfer
+Heat
+P = 1 atm
+T = 20°C
+STATE 1
+FIGURE 4–6
+At 1 atm and 20°C, water exists in the
+liquid phase (compressed liquid).
+Heat
+P = 1 atm
+T = 100°C
+STATE 2
+FIGURE 4–7
+At 1 atm pressure and 100°C, water
+exists as a liquid that is ready to
+vaporize (saturated liquid).
+P = 1 atm
+T = 100°C
+STATE 3
+Heat
+Saturated
+vapor
+Saturated
+liquid
+FIGURE 4–8
+As more heat is transferred, part of the
+saturated liquid vaporizes (saturated
+liquid–vapor mixture).
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+118
+© The McGraw−Hill 
+Companies, 2008
+P  1 atm). A vapor that is not about to condense (i.e., not a saturated
+vapor) is called a superheated vapor. Therefore, water at state 5 is a super-
+heated vapor. This constant-pressure phase-change process is illustrated on a
+T-v diagram in Fig. 4–11.
+If the entire process described here is reversed by cooling the water while
+maintaining the pressure at the same value, the water will go back to state 1,
+retracing the same path, and in so doing, the amount of heat released will
+exactly match the amount of heat added during the heating process.
+In our daily life, water implies liquid water and steam implies water
+vapor. In thermodynamics, however, both water and steam usually mean
+only one thing: H2O.
+Saturation Temperature and Saturation Pressure
+It probably came as no surprise to you that water started to boil at 100°C.
+Strictly speaking, the statement “water boils at 100°C” is incorrect. The cor-
+rect statement is “water boils at 100°C at 1 atm pressure.” The only reason
+water started boiling at 100°C was because we held the pressure constant 
+at 1 atm (101.325 kPa). If the pressure inside the cylinder were raised to
+500 kPa by adding weights on top of the piston, water would start boiling at
+151.8°C. That is, the temperature at which water starts boiling depends on
+the pressure; therefore, if the pressure is fixed, so is the boiling temperature.
+At a given pressure, the temperature at which a pure substance changes
+phase is called the saturation temperature Tsat. Likewise, at a given tem-
+perature, the pressure at which a pure substance changes phase is called the
+saturation pressure Psat. At a pressure of 101.325 kPa, Tsat is 99.97°C.
+Conversely, at a temperature of 99.97°C, Psat is 101.325 kPa. (At 100.00°C,
+Psat is 101.42 kPa in the ITS-90 discussed in Chap. 2.)
+Saturation tables that list the saturation pressure against the tempera-
+ture (or the saturation temperature against the pressure) are available for
+practically all substances. A partial listing of such a table is given in
+Chapter 4
+|
+113
+STATE 4
+Heat
+P = 1 atm
+T = 100°C
+FIGURE 4–9
+At 1 atm pressure, the temperature
+remains constant at 100°C until the
+last drop of liquid is vaporized
+(saturated vapor).
+STATE 5
+Heat
+P = 1 atm
+T = 300°C
+FIGURE 4–10
+As more heat is transferred, the
+temperature of the vapor starts to rise
+(superheated vapor).
+2
+Saturated
+mixture
+4
+5
+Superheated
+T, °C
+300
+100
+20
+1
+vapor
+3
+Compressed
+liquid
+P = 1 atm
+v
+FIGURE 4–11
+T-v diagram for the heating process of water at constant pressure.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+119
+© The McGraw−Hill 
+Companies, 2008
+Table 4–1 for water. This table indicates that the pressure of water changing
+phase (boiling or condensing) at 25°C must be 3.17 kPa, and the pressure of
+water must be maintained at 3976 kPa (about 40 atm) to have it boil at
+250°C. Also, water can be frozen by dropping its pressure below 0.61 kPa,
+as discussed in more detail in Section 4.4.
+It takes a large amount of energy to melt a solid or vaporize a liquid. The
+amount of energy absorbed or released during a phase-change process is
+called the latent heat. More specifically, the amount of energy absorbed
+during melting is called the latent heat of fusion and is equivalent to the
+amount of energy released during freezing. Similarly, the amount of energy
+absorbed during vaporization is called the latent heat of vaporization and
+is equivalent to the energy released during condensation. The magnitudes of
+the latent heats depend on the temperature or pressure at which the phase
+change occurs. At 1 atm pressure, the latent heat of fusion of water is 
+333.7 kJkg and the latent heat of vaporization is 2256.5 kJkg.
+During a phase-change process, pressure and temperature are obviously
+dependent properties, and there is a definite relation between them, that is,
+Tsat  f(Psat). A plot of Tsat versus Psat, such as the one given for water in
+Fig. 4–12, is called a liquid–vapor saturation curve. A curve of this kind
+is characteristic of all pure substances.
+It is clear from Fig. 4–12 that Tsat increases with Psat. Thus, a substance
+at higher pressure boils at a higher temperature. In the kitchen, higher boil-
+ing temperatures mean shorter cooking times and energy savings. A beef
+stew, for example, may take 1 to 2 h to cook in a regular pan that operates
+at 1 atm pressure, but only 20 min in a pressure cooker operating at 3 atm
+absolute pressure (corresponding boiling temperature: 134°C).
+The atmospheric pressure, and thus the boiling temperature of water,
+decreases with elevation. Therefore, it takes longer to cook at higher alti-
+tudes than it does at sea level (unless a pressure cooker is used). For exam-
+ple, the standard atmospheric pressure at an elevation of 2000 m is 79.50 kPa,
+which corresponds to a boiling temperature of 93.3°C as opposed to 100°C
+at sea level (zero elevation). The variation of the boiling temperature of
+water with altitude at standard atmospheric conditions is given in Table 4–2.
+For each 1000 m increase in elevation, the boiling temperature drops by 
+a little over 3°C. Note that the atmospheric pressure at a location, and thus
+114
+|
+Introduction to Thermodynamics and Heat Transfer
+TABLE 4–1
+Saturation (boiling) pressure of
+water at various temperatures
+Saturation
+Temperature, 
+pressure,
+T, °C
+Psat, kPa
+10
+0.26
+5
+0.40
+0
+0.61
+5
+0.87
+10
+1.23
+15
+1.71
+20
+2.34
+25
+3.17
+30
+4.25
+40
+7.39
+50
+12.35
+100
+101.4
+150
+476.2
+200
+1555
+250
+3976
+300
+8588
+400
+200
+00
+200
+150
+100
+50
+600
+Tsat,°C
+Psat, kPa
+FIGURE 4–12
+The liquid–vapor saturation curve of a
+pure substance (numerical values are
+for water).
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+120
+© The McGraw−Hill 
+Companies, 2008
+the boiling temperature, changes slightly with the weather conditions. 
+But the corresponding change in the boiling temperature is no more than
+about 1°C.
+Some Consequences of Tsat and Psat Dependence
+We mentioned earlier that a substance at a specified pressure boils at the
+saturation temperature corresponding to that pressure. This phenomenon
+allows us to control the boiling temperature of a substance by simply con-
+trolling the pressure, and it has numerous applications in practice. Below we
+give some examples. The natural drive to achieve phase equilibrium by
+allowing some liquid to evaporate is at work behind the scenes.
+Consider a sealed can of liquid refrigerant-134a in a room at 25°C. If the
+can has been in the room long enough, the temperature of the refrigerant in
+the can is also 25°C. Now, if the lid is opened slowly and some refrigerant
+is allowed to escape, the pressure in the can starts dropping until it reaches
+the atmospheric pressure. If you are holding the can, you will notice its tem-
+perature dropping rapidly, and even ice forming outside the can if the air is
+humid. A thermometer inserted in the can would register 26°C when the
+pressure drops to 1 atm, which is the saturation temperature of refrigerant-
+134a at that pressure. The temperature of the liquid refrigerant remains at
+26°C until the last drop of it vaporizes.
+Another aspect of this interesting physical phenomenon is that a liquid
+cannot vaporize unless it absorbs energy in the amount of the latent heat of
+vaporization, which is 217 kJkg for refrigerant-134a at 1 atm. Therefore,
+the rate of vaporization of the refrigerant depends on the rate of heat trans-
+fer to the can: the larger the rate of heat transfer, the higher the rate of
+vaporization. The rate of heat transfer to the can and thus the rate of vapor-
+ization of the refrigerant can be minimized by insulating the can heavily. In
+the limiting case of no heat transfer, the refrigerant would remain in the can
+as a liquid at 26°C indefinitely.
+The boiling temperature of nitrogen at atmospheric pressure is 196°C
+(see Table A–3a). This means the temperature of liquid nitrogen exposed to
+the atmosphere must be 196°C since some nitrogen will be evaporating.
+The temperature of liquid nitrogen remains constant at 196°C until it is
+depleted. For this reason, nitrogen is commonly used in low-temperature
+scientific studies (such as superconductivity) and cryogenic applications to
+maintain a test chamber at a constant temperature of 196°C. This is done by
+placing the test chamber into a liquid nitrogen bath that is open to the atmo-
+sphere. Any heat transfer from the environment to the test section is absorbed
+by the nitrogen, which evaporates isothermally and keeps the test chamber
+temperature constant at 196°C (Fig. 4–13). The entire test section must be
+insulated heavily to minimize heat transfer and thus liquid nitrogen con-
+sumption. Liquid nitrogen is also used for medical purposes to burn off
+unsightly spots (e.g., warts) on the skin. This is done by soaking a cotton
+swab in liquid nitrogen and wetting the target area with it. As the nitrogen
+evaporates, it freezes the affected skin by rapidly absorbing heat from it.
+A practical way of cooling leafy vegetables is vacuum cooling, which is
+based on reducing the pressure of the sealed cooling chamber to the satura-
+tion pressure at the desired low temperature, and evaporating some water
+Chapter 4
+|
+115
+TABLE 4–2
+Variation of the standard
+atmospheric pressure and the
+boiling (saturation) temperature of
+water with altitude
+Atmospheric Boiling
+Elevation,
+pressure,
+tempera-
+m
+kPa
+ture, °C
+0
+101.33
+100.0
+1,000
+89.55
+96.5
+2,000
+79.50
+93.3
+5,000
+54.05
+83.3
+10,000
+26.50
+66.3
+20,000
+5.53
+34.7
+25°C
+Liquid N2
+–196°C
+N2 vapor
+–196°C
+Insulation
+Test
+chamber
+–196°C
+FIGURE 4–13
+The temperature of liquid nitrogen
+exposed to the atmosphere remains
+constant at 196°C, and thus it
+maintains the test chamber at 196°C.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+121
+© The McGraw−Hill 
+Companies, 2008
+from the products to be cooled. The heat of vaporization during evaporation
+is absorbed from the products, which lowers the products’ temperature. The
+saturation pressure of water at 0°C is 0.61 kPa, and the products can be
+cooled to 0°C by lowering the pressure to this level. The cooling rate can be
+increased by lowering the pressure below 0.61 kPa, but this is not desirable
+because of the danger of freezing and the added cost.
+In vacuum cooling, there are two distinct stages. In the first stage, the
+products at ambient temperature, say at 25°C, are loaded into the chamber,
+and the operation begins. The temperature in the chamber remains constant
+until the saturation pressure is reached, which is 3.17 kPa at 25°C. In the
+second stage that follows, saturation conditions are maintained inside at pro-
+gressively lower pressures and the corresponding lower temperatures until
+the desired temperature is reached (Fig. 4–14).
+Vacuum cooling is usually more expensive than the conventional refriger-
+ated cooling, and its use is limited to applications that result in much faster
+cooling. Products with large surface area per unit mass and a high tendency
+to release moisture such as lettuce and spinach are well-suited for vacuum
+cooling. Products with low surface area to mass ratio are not suitable, espe-
+cially those that have relatively impervious peels such as tomatoes and
+cucumbers. Some products such as mushrooms and green peas can be vac-
+uum cooled successfully by wetting them first.
+The vacuum cooling just described becomes vacuum freezing if the
+vapor pressure in the vacuum chamber is dropped below 0.61 kPa, the satu-
+ration pressure of water at 0°C. The idea of making ice by using a vacuum
+pump is nothing new. Dr. William Cullen actually made ice in Scotland in
+1775 by evacuating the air in a water tank (Fig. 4–15).
+Package icing is commonly used in small-scale cooling applications to
+remove heat and keep the products cool during transit by taking advantage
+of the large latent heat of fusion of water, but its use is limited to products
+that are not harmed by contact with ice. Also, ice provides moisture as well
+as refrigeration.
+4–4
+■PROPERTY DIAGRAMS FOR PHASE-CHANGE
+PROCESSES
+The variations of properties during phase-change processes are best studied
+and understood with the help of property diagrams. Next, we develop and
+discuss the T-v, P-v, and P-T diagrams for pure substances.
+1
+The T-v Diagram
+The phase-change process of water at 1 atm pressure was described in detail
+in the last section and plotted on a T-v diagram in Fig. 4–11. Now we repeat
+this process at different pressures to develop the T-v diagram.
+Let us add weights on top of the piston until the pressure inside the cylin-
+der reaches 1 MPa. At this pressure, water has a somewhat smaller specific
+volume than it does at 1 atm pressure. As heat is transferred to the water at
+this new pressure, the process follows a path that looks very much like the
+process path at 1 atm pressure, as shown in Fig. 4–16, but there are some
+noticeable differences. First, water starts boiling at a much higher tempera-
+116
+|
+Introduction to Thermodynamics and Heat Transfer
+Pressure, kPa
+End of cooling
+(0°C, 0.61 kPa)
+Start of cooling
+(25°C, 100 kPa)
+Temperature,
+°C
+25
+0
+100
+10
+3.17
+0.61
+0
+1
+FIGURE 4–14
+The variation of the temperature of
+fruits and vegetables with pressure
+during vacuum cooling from 25C to
+0C.
+Water
+Ice
+vapor
+Evaporation
+Low vapor pressure
+Insulation
+Air + Vapor
+pressure
+High
+Vacuum
+pump
+FIGURE 4–15
+In 1775, ice was made by evacuating
+the air space in a water tank.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+122
+© The McGraw−Hill 
+Companies, 2008
+ture (179.9°C) at this pressure. Second, the specific volume of the saturated
+liquid is larger and the specific volume of the saturated vapor is smaller
+than the corresponding values at 1 atm pressure. That is, the horizontal line
+that connects the saturated liquid and saturated vapor states is much shorter.
+As the pressure is increased further, this saturation line continues to
+shrink, as shown in Fig. 4–16, and it becomes a point when the pressure
+reaches 22.06 MPa for the case of water. This point is called the critical
+point, and it is defined as the point at which the saturated liquid and satu-
+rated vapor states are identical.
+The temperature, pressure, and specific volume of a substance at the criti-
+cal point are called, respectively, the critical temperature Tcr, critical pres-
+sure Pcr, and critical specific volume vcr. The critical-point properties of
+water are Pcr  22.06 MPa, Tcr  373.95°C, and vcr  0.003106 m3/kg.
+For helium, they are 0.23 MPa, 267.85°C, and 0.01444 m3/kg. The critical
+properties for various substances are given in Table A–1 in the appendix.
+At pressures above the critical pressure, there is not a distinct phase-
+change process (Fig. 4–17). Instead, the specific volume of the substance
+continually increases, and at all times there is only one phase present. Even-
+tually, it resembles a vapor, but we can never tell when the change has
+occurred. Above the critical state, there is no line that separates the com-
+Chapter 4
+|
+117
+0.003106
+373.95
+v, m3/kg
+Saturated
+vapor
+Saturated
+liquid
+Critical point
+T, °C
+P = 25 MPa
+P = 22.06 MPa
+P = 15 MPa
+P = 8 MPa
+P = 1 MPa
+P = 0.1 MPa
+P = 0.01 MPa
+FIGURE 4–16
+T-v diagram of constant-pressure phase-change processes of a pure substance at various pressures (numerical values are
+for water).
+T
+LIQUID
+Critical
+point
+P > Pcr
+P < Pcr
+Pcr
+Phase
+change
+Tcr
+vcr
+VAPOR
+v
+FIGURE 4–17
+At supercritical pressures (P  Pcr),
+there is no distinct phase-change
+(boiling) process.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+123
+© The McGraw−Hill 
+Companies, 2008
+pressed liquid region and the superheated vapor region. However, it is cus-
+tomary to refer to the substance as superheated vapor at temperatures above
+the critical temperature and as compressed liquid at temperatures below the
+critical temperature.
+The saturated liquid states in Fig. 4–16 can be connected by a line called
+the saturated liquid line, and saturated vapor states in the same figure can
+be connected by another line, called the saturated vapor line. These two
+lines meet at the critical point, forming a dome as shown in Fig. 4–18. All
+the compressed liquid states are located in the region to the left of the satu-
+rated liquid line, called the compressed liquid region. All the superheated
+vapor states are located to the right of the saturated vapor line, called the
+superheated vapor region. In these two regions, the substance exists in a
+single phase, a liquid or a vapor. All the states that involve both phases in
+equilibrium are located under the dome, called the saturated liquid–vapor
+mixture region, or the wet region.
+2
+The P-v Diagram
+The general shape of the P-v diagram of a pure substance is very much like
+the T-v diagram, but the T  constant lines on this diagram have a down-
+ward trend, as shown in Fig. 4–19.
+Consider again a piston–cylinder device that contains liquid water at 
+1 MPa and 150°C. Water at this state exists as a compressed liquid. Now the
+weights on top of the piston are removed one by one so that the pressure
+inside the cylinder decreases gradually (Fig. 4–20). The water is allowed to
+exchange heat with the surroundings so its temperature remains constant. As
+the pressure decreases, the volume of the water increases slightly. When the
+118
+|
+Introduction to Thermodynamics and Heat Transfer
+T
+Critical
+point
+line
+liquid
+Saturated
+line
+vapor
+Saturated
+P2 = const. > P1
+P1 = const.
+COMPRESSED
+LIQUID
+REGION
+SATURATED
+LIQUID–VAPOR
+REGION
+SUPERHEATED
+VAPOR
+REGION
+v
+FIGURE 4–18
+T-v diagram of a pure substance.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+124
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+|
+119
+P
+Critical
+point
+line
+liquid
+Saturated
+line
+vapor
+Saturated
+T2 = const. > T1
+T1 = const.
+COMPRESSED
+LIQUID
+REGION
+SATURATED
+LIQUID–VAPOR
+REGION
+SUPERHEATED
+VAPOR
+REGION
+v
+FIGURE 4–19
+P-v diagram of a pure substance.
+pressure reaches the saturation-pressure value at the specified temperature
+(0.4762 MPa), the water starts to boil. During this vaporization process, heat
+is being added, but both the temperature and the pressure remain constant,
+and the specific volume increases. Once the last drop of liquid is vaporized,
+further reduction in pressure results in a further increase in specific volume.
+Notice that during the phase-change process, we did not remove any weights.
+Doing so would cause the pressure and therefore the temperature to drop
+[since Tsat  f (Psat)], and the process would no longer be isothermal.
+When the process is repeated for other temperatures, similar paths are
+obtained for the phase-change processes. Connecting the saturated liquid
+and the saturated vapor states by a curve, we obtain the P-v diagram of a
+pure substance, as shown in Fig. 4–19.
+Extending the Diagrams to Include 
+the Solid Phase
+The two equilibrium diagrams developed so far represent the equilibrium
+states involving the liquid and the vapor phases only. However, these dia-
+grams can easily be extended to include the solid phase as well as the
+solid–liquid and the solid–vapor saturation regions. The basic principles dis-
+cussed in conjunction with the liquid–vapor phase-change process apply
+equally to the solid–liquid and solid–vapor phase-change processes. Most
+substances contract during a solidification (i.e., freezing) process. Others,
+like water, expand as they freeze. The P-v diagrams for both groups of sub-
+stances are given in Figs. 4–21 and 4–22. These two diagrams differ only in
+Heat
+P = 1 MPa
+T = 150°C
+FIGURE 4–20
+The pressure in a piston–cylinder
+device can be reduced by reducing the
+weight of the piston.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+125
+© The McGraw−Hill 
+Companies, 2008
+the solid–liquid saturation region. The T-v diagrams look very much like the
+P-v diagrams, especially for substances that contract on freezing.
+The fact that water expands upon freezing has vital consequences in
+nature. If water contracted on freezing as most other substances do, the ice
+formed would be heavier than the liquid water, and it would settle to the
+bottom of rivers, lakes, and oceans instead of floating at the top. The sun’s
+120
+|
+Introduction to Thermodynamics and Heat Transfer
+P
+Critical
+point
+LIQUID + VAPOR 
+VAPOR
+LIQUID
+SOLID + LIQUID
+SOLID
+Triple line
+SOLID + VAPOR
+v
+FIGURE 4–21
+P-v diagram of a substance that
+contracts on freezing.
+P
+Critical
+point
+LIQUID + VAPOR 
+VAPOR
+LIQUID
+SOLID + LIQUID
+SOLID
+Triple line
+SOLID + VAPOR
+v
+FIGURE 4–22
+P-v diagram of a substance that
+expands on freezing (such as water).
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+126
+© The McGraw−Hill 
+Companies, 2008
+rays would never reach these ice layers, and the bottoms of many rivers,
+lakes, and oceans would be covered with ice at times, seriously disrupting
+marine life.
+We are all familiar with two phases being in equilibrium, but under some
+conditions all three phases of a pure substance coexist in equilibrium
+(Fig. 4–23). On P-v or T-v diagrams, these triple-phase states form a line
+called the triple line. The states on the triple line of a substance have the
+same pressure and temperature but different specific volumes. The triple
+line appears as a point on the P-T diagrams and, therefore, is often called
+the triple point. The triple-point temperatures and pressures of various sub-
+stances are given in Table 4–3. For water, the triple-point temperature and
+pressure are 0.01°C and 0.6117 kPa, respectively. That is, all three phases of
+water coexist in equilibrium only if the temperature and pressure have pre-
+cisely these values. No substance can exist in the liquid phase in stable
+equilibrium at pressures below the triple-point pressure. The same can
+be said for temperature for substances that contract on freezing. However,
+Chapter 4
+|
+121
+VAPOR
+LIQUID
+SOLID
+FIGURE 4–23
+At triple-point pressure and
+temperature, a substance exists in
+three phases in equilibrium.
+TABLE 4–3
+Triple-point temperatures and pressures of various substances
+Substance
+Formula
+Ttp, K
+Ptp, kPa
+Acetylene
+C2H2
+192.4
+120
+Ammonia
+NH3
+195.40
+6.076
+Argon
+A
+83.81
+68.9
+Carbon (graphite)
+C
+3900
+10,100
+Carbon dioxide
+CO2
+216.55
+517
+Carbon monoxide
+CO
+68.10
+15.37
+Deuterium
+D2
+18.63
+17.1
+Ethane
+C2H6
+89.89
+8 
+ 104
+Ethylene
+C2H4
+104.0
+0.12
+Helium 4 (l point)
+He
+2.19
+5.1
+Hydrogen
+H2
+13.84
+7.04
+Hydrogen chloride
+HCl
+158.96
+13.9
+Mercury
+Hg
+234.2
+1.65 
+ 107
+Methane
+CH4
+90.68
+11.7
+Neon
+Ne
+24.57
+43.2
+Nitric oxide
+NO
+109.50
+21.92
+Nitrogen
+N2
+63.18
+12.6
+Nitrous oxide
+N2O
+182.34
+87.85
+Oxygen
+O2
+54.36
+0.152
+Palladium
+Pd
+1825
+3.5 
+ 103
+Platinum
+Pt
+2045
+2.0 
+ 104
+Sulfur dioxide
+SO2
+197.69
+1.67
+Titanium
+Ti
+1941
+5.3 
+ 103
+Uranium hexafluoride
+UF6
+337.17
+151.7
+Water
+H2O
+273.16
+0.61
+Xenon
+Xe
+161.3
+81.5
+Zinc
+Zn
+692.65
+0.065
+Source: Data from National Bureau of Standards (U.S.) Circ., 500 (1952).
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+127
+© The McGraw−Hill 
+Companies, 2008
+substances at high pressures can exist in the liquid phase at temperatures
+below the triple-point temperature. For example, water cannot exist in liquid
+form in equilibrium at atmospheric pressure at temperatures below 0°C, but
+it can exist as a liquid at 20°C at 200 MPa pressure. Also, ice exists at
+seven different solid phases at pressures above 100 MPa.
+There are two ways a substance can pass from the solid to vapor phase:
+either it melts first into a liquid and subsequently evaporates, or it evapo-
+rates directly without melting first. The latter occurs at pressures below the
+triple-point value, since a pure substance cannot exist in the liquid phase at
+those pressures (Fig. 4–24). Passing from the solid phase directly into the
+vapor phase is called sublimation. For substances that have a triple-point
+pressure above the atmospheric pressure such as solid CO2 (dry ice), subli-
+mation is the only way to change from the solid to vapor phase at atmos-
+pheric conditions.
+3
+The P-T Diagram
+Figure 4–25 shows the P-T diagram of a pure substance. This diagram is
+often called the phase diagram since all three phases are separated from
+each other by three lines. The sublimation line separates the solid and vapor
+regions, the vaporization line separates the liquid and vapor regions, and the
+melting (or fusion) line separates the solid and liquid regions. These three
+lines meet at the triple point, where all three phases coexist in equilibrium.
+The vaporization line ends at the critical point because no distinction can be
+made between liquid and vapor phases above the critical point. Substances
+that expand and contract on freezing differ only in the melting line on the 
+P-T diagram.
+122
+|
+Introduction to Thermodynamics and Heat Transfer
+VAPOR
+SOLID
+FIGURE 4–24
+At low pressures (below the triple-
+point value), solids evaporate without
+melting first (sublimation).
+T
+P
+Critical
+point
+Triple point
+Sublimation
+Melting
+Melting
+Vaporization
+LIQUID
+VAPOR
+Substances
+that expand
+on freezing
+Substances
+that contract
+on freezing
+SOLID
+FIGURE 4–25
+P-T diagram of pure substances.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+128
+© The McGraw−Hill 
+Companies, 2008
+The P-v-T Surface
+The state of a simple compressible substance is fixed by any two indepen-
+dent, intensive properties. Once the two appropriate properties are fixed, all
+the other properties become dependent properties. Remembering that any
+equation with two independent variables in the form z  z(x, y) represents a
+surface in space, we can represent the P-v-T behavior of a substance as a
+surface in space, as shown in Figs. 4–26 and 4–27. Here T and v may be
+Chapter 4
+|
+123
+Critical
+point
+Solid
+Solid–Liquid
+Solid–Vapor
+Temperature
+Volume
+Triple line
+Liquid–
+Vapor
+Vapor
+Gas
+Liquid
+Pressure
+FIGURE 4–26
+P-v-T surface of a substance that
+contracts on freezing.
+Critical
+point
+Solid
+Solid–Vapor
+Temperature
+Volume
+Triple line
+Liquid–
+Vapor
+Vapor
+Gas
+Liquid
+Pressure
+FIGURE 4–27
+P-v-T surface of a substance that
+expands on freezing (like water).
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+129
+© The McGraw−Hill 
+Companies, 2008
+viewed as the independent variables (the base) and P as the dependent vari-
+able (the height).
+All the points on the surface represent equilibrium states. All states along
+the path of a quasi-equilibrium process lie on the P-v-T surface since such a
+process must pass through equilibrium states. The single-phase regions
+appear as curved surfaces on the P-v-T surface, and the two-phase regions
+as surfaces perpendicular to the P-T plane. This is expected since the pro-
+jections of two-phase regions on the P-T plane are lines.
+All the two-dimensional diagrams we have discussed so far are merely
+projections of this three-dimensional surface onto the appropriate planes. A
+P-v diagram is just a projection of the P-v-T surface on the P-v plane, and
+a T-v diagram is nothing more than the bird’s-eye view of this surface. The
+P-v-T surfaces present a great deal of information at once, but in a thermo-
+dynamic analysis it is more convenient to work with two-dimensional dia-
+grams, such as the P-v and T-v diagrams.
+4–5
+■PROPERTY TABLES
+For most substances, the relationships among thermodynamic properties are
+too complex to be expressed by simple equations. Therefore, properties are
+frequently presented in the form of tables. Some thermodynamic properties
+can be measured easily, but others cannot and are calculated by using the
+relations between them and measurable properties. The results of these mea-
+surements and calculations are presented in tables in a convenient format. In
+the following discussion, the steam tables are used to demonstrate the use of
+thermodynamic property tables. Property tables of other substances are used
+in the same manner.
+For each substance, the thermodynamic properties are listed in more than
+one table. In fact, a separate table is prepared for each region of interest
+such as the superheated vapor, compressed liquid, and saturated (mixture)
+regions. Property tables are given in the appendix in both SI and English
+units. The tables in English units carry the same number as the correspond-
+ing tables in SI, followed by an identifier E. Tables A–6 and A–6E, for
+example, list properties of superheated water vapor, the former in SI and the
+latter in English units. Before we get into the discussion of property tables,
+we define a new property called enthalpy.
+Enthalpy—A Combination Property
+A person looking at the tables will notice two new properties: enthalpy
+h and entropy s. Entropy is a property associated with the second law of
+thermodynamics, and we do not use it until it is properly defined in Chap. 8.
+However, it is appropriate to introduce enthalpy at this point.
+In the analysis of certain types of processes, particularly in power genera-
+tion and refrigeration (Fig. 4–28), we frequently encounter the combination
+of properties u  Pv. For the sake of simplicity and convenience, this com-
+bination is defined as a new property, enthalpy, and given the symbol h:
+(4–1)
+h  u  Pv  
+1kJ>kg2
+124
+|
+Introduction to Thermodynamics and Heat Transfer
+Control
+volume
+u1
+P1v1
+u2
+P2v2
+FIGURE 4–28
+The combination u  Pv is frequently
+encountered in the analysis of control
+volumes.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+130
+© The McGraw−Hill 
+Companies, 2008
+or,
+(4–2)
+Both the total enthalpy H and specific enthalpy h are simply referred to
+as enthalpy since the context clarifies which one is meant. Notice that
+the equations given above are dimensionally homogeneous. That is, the unit
+of the pressure–volume product may differ from the unit of the internal
+energy by only a factor (Fig. 4–29). For example, it can be easily shown
+that 1 kPa · m3  1 kJ. In some tables encountered in practice, the internal
+energy u is frequently not listed, but it can always be determined from
+u  h  Pv.
+The widespread use of the property enthalpy is due to Professor Richard
+Mollier, who recognized the importance of the group u  Pv in the analysis
+of steam turbines and in the representation of the properties of steam in tab-
+ular and graphical form (as in the famous Mollier chart). Mollier referred to
+the group u  Pv as heat content and total heat. These terms were not quite
+consistent with the modern thermodynamic terminology and were replaced
+in the 1930s by the term enthalpy (from the Greek word enthalpien, which
+means to heat).
+1a
+Saturated Liquid and Saturated Vapor States
+The properties of saturated liquid and saturated vapor for water are listed in
+Tables A–4 and A–5. Both tables give the same information. The only dif-
+ference is that in Table A–4 properties are listed under temperature and in
+Table A–5 under pressure. Therefore, it is more convenient to use Table A–4
+when temperature is given and Table A–5 when pressure is given. The use
+of Table A–4 is illustrated in Fig. 4–30.
+The subscript f is used to denote properties of a saturated liquid, and the
+subscript g to denote the properties of saturated vapor. These symbols are
+commonly used in thermodynamics and originated from the German words
+for liquid and vapor. Another subscript commonly used is fg, which denotes
+the difference between the saturated vapor and saturated liquid values of the
+same property. For example,
+The quantity hfg is called the enthalpy of vaporization (or latent heat
+of vaporization). It represents the amount of energy needed to vaporize a
+unit mass of saturated liquid at a given temperature or pressure. It decreases
+as the temperature or pressure increases and becomes zero at the critical
+point.
+vfg  difference between vg and vf 1that is, vfg  vg  vf2
+vg  specific volume of saturated vapor
+vf  specific volume of saturated liquid
+H  U  PV  
+1kJ2
+Chapter 4
+|
+125
+kPa · m3
+kPa · m3/kg
+bar · m3
+MPa · m3
+psi · ft3
+ ≡ kJ
+ ≡ kJ/kg
+ ≡ 100 kJ
+ ≡ 1000 kJ
+ ≡ 0.18505 Btu 
+FIGURE 4–29
+The product pressure 
+ volume has
+energy units, and the product pres-
+sure 
+ speciﬁc volume has energy per
+unit mass units.
+Temperature
+Specific
+volume of
+saturated
+liquid
+Corresponding
+saturation
+pressure
+Specific
+volume of
+saturated
+vapor
+85       57.868
+90       70.183
+95       84.609
+0.001032     2.8261
+0.001036     2.3593
+0.001040     1.9808
+Sat.
+Temp.
+°C
+T
+Specific volume
+m3/kg
+Sat.
+liquid
+vf
+Sat.
+vapor
+vg
+press.
+kPa
+Psat
+FIGURE 4–30
+A partial list of Table A–4.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+131
+© The McGraw−Hill 
+Companies, 2008
+126
+|
+Introduction to Thermodynamics and Heat Transfer
+EXAMPLE 4–1
+Pressure of Saturated Liquid in a Tank
+A rigid tank contains 50 kg of saturated liquid water at 90°C. Determine the
+pressure in the tank and the volume of the tank.
+Solution
+A rigid tank contains saturated liquid water. The pressure and vol-
+ume of the tank are to be determined.
+Analysis
+The state of the saturated liquid water is shown on a T-v diagram
+in Fig. 4–31. Since saturation conditions exist in the tank, the pressure
+must be the saturation pressure at 90°C:
+The specific volume of the saturated liquid at 90°C is
+Then the total volume of the tank becomes
+Discussion
+Only one property (T ) is needed since we are told that the state
+is a saturated liquid.
+V  mv  150 kg2 10.001036 m3>kg2  0.0518 m3
+v  vf @ 90°C  0.001036 m3>kg  
+1Table A–42
+P  Psat @ 90°C  70.183 kPa  
+1Table A–42
+EXAMPLE 4–2
+Temperature of Saturated Vapor in a Cylinder
+A piston–cylinder device contains 2 ft3 of saturated water vapor at 50-psia
+pressure. Determine the temperature and the mass of the vapor inside the
+cylinder.
+Solution
+A cylinder contains saturated water vapor. The temperature and
+the mass of vapor are to be determined.
+Analysis
+The state of the saturated water vapor is shown on a P-v diagram
+in Fig. 4–32. Since the cylinder contains saturated vapor at 50 psia, the
+temperature inside must be the saturation temperature at this pressure:
+The specific volume of the saturated vapor at 50 psia is
+Then the mass of water vapor inside the cylinder becomes
+Discussion
+Along the saturated vapor line, temperature is a unique function
+of pressure.
+m  V
+v 
+2 ft3
+8.5175 ft3>lbm  0.235 lbm
+v  vg @ 50 psia  8.5175 ft3>lbm 
+1Table A–5E2
+T  Tsat @ 50 psia  280.99°F  
+1Table A–5E2
+EXAMPLE 4–3
+Volume and Energy Change during Evaporation
+A mass of 200 g of saturated liquid water is completely vaporized at a con-
+stant pressure of 100 kPa. Determine (a) the volume change and (b) the
+amount of energy transferred to the water.
+P
+=
+7
+0
+.
+1
+8
+3
+kPa
+T,°C
+vf
+v
+90
+Sat. liquid
+T = 90°C
+FIGURE 4–31
+Schematic and T-v diagram for
+Example 4–1.
+P, psia
+vg
+v
+50
+Saturated
+vapor
+P = 50 psia
+V = 2 ft3
+T = 280.99F
+FIGURE 4–32
+Schematic and P-v diagram for
+Example 4–2.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+132
+© The McGraw−Hill 
+Companies, 2008
+1b
+Saturated Liquid–Vapor Mixture
+During a vaporization process, a substance exists as part liquid and part
+vapor. That is, it is a mixture of saturated liquid and saturated vapor
+(Fig. 4–34). To analyze this mixture properly, we need to know the propor-
+tions of the liquid and vapor phases in the mixture. This is done by defining
+a new property called the quality x as the ratio of the mass of vapor to the
+total mass of the mixture:
+(4–3)
+where
+Quality has significance for saturated mixtures only. It has no meaning in
+the compressed liquid or superheated vapor regions. Its value is between 0
+and 1. The quality of a system that consists of saturated liquid is 0 (or 
+0 percent), and the quality of a system consisting of saturated vapor is 1 (or
+100 percent). In saturated mixtures, quality can serve as one of the two
+independent intensive properties needed to describe a state. Note that the
+properties of the saturated liquid are the same whether it exists alone or in
+a mixture with saturated vapor. During the vaporization process, only the
+amount of saturated liquid changes, not its properties. The same can be said
+about a saturated vapor.
+mtotal  mliquid  mvapor  mf  mg
+x 
+mvapor
+mtotal
+Chapter 4
+|
+127
+P, kPa
+100
+vf
+vg
+v
+Sat. liquid
+P = 100 kPa
+Sat. vapor
+P = 100 kPa
+FIGURE 4–33
+Schematic and P-v diagram for
+Example 4–3.
+Solution
+Saturated liquid water is vaporized at constant pressure. The vol-
+ume change and the energy transferred are to be determined.
+Analysis
+(a) The process described is illustrated on a P-v diagram in
+Fig. 4–33. The volume change per unit mass during a vaporization process is
+vfg, which is the difference between vg and vf. Reading these values from
+Table A–5 at 100 kPa and substituting yield
+Thus,
+(b) The amount of energy needed to vaporize a unit mass of a substance at a
+given pressure is the enthalpy of vaporization at that pressure, which is hfg 
+2257.5 kJ/kg for water at 100 kPa. Thus, the amount of energy transferred is
+Discussion
+Note that we have considered the first four decimal digits of vfg
+and disregarded the rest. This is because vg has significant numbers to the
+first four decimal places only, and we do not know the numbers in the other
+decimal places. Copying all the digits from the calculator would mean that
+we are assuming vg  1.694100, which is not necessarily the case. It could
+very well be that vg  1.694138 since this number, too, would truncate to
+1.6941. All the digits in our result (1.6931) are significant. But if we did
+not truncate the result, we would obtain vfg  1.693057, which falsely
+implies that our result is accurate to the sixth decimal place.
+mhfg  10.2 kg2 12257.5 kJ>kg2  451.5 kJ
+¢V  mvfg  10.2 kg2 11.6931 m3>kg2  0.3386 m3
+vfg  vg  vf  1.6941  0.001043  1.6931 m3>kg
+Saturated l
+iquid
+sta
+te
+s
+S
+at
+ura
+ted va
+po
+r
+sta
+tes
+P or T
+Critical point
+Sat. liquid
+Sat. vapor
+v
+FIGURE 4–34
+The relative amounts of liquid and
+vapor phases in a saturated mixture are
+specified by the quality x.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+133
+© The McGraw−Hill 
+Companies, 2008
+A saturated mixture can be treated as a combination of two subsystems:
+the saturated liquid and the saturated vapor. However, the amount of mass
+for each phase is usually not known. Therefore, it is often more convenient
+to imagine that the two phases are well mixed, forming a homogeneous
+mixture (Fig. 4–35). Then the properties of this “mixture” are simply the
+average properties of the saturated liquid–vapor mixture under consider-
+ation. Here is how it is done.
+Consider a tank that contains a saturated liquid–vapor mixture. The vol-
+ume occupied by saturated liquid is Vf, and the volume occupied by satu-
+rated vapor is Vg. The total volume V is the sum of the two:
+Dividing by mt yields
+since x  mg/mt. This relation can also be expressed as
+(4–4)
+where vfg  vg  vf. Solving for quality, we obtain
+(4–5)
+Based on this equation, quality is related to the horizontal distances on a
+P-v or T-v diagram (Fig. 4–36). At a given temperature or pressure, the
+numerator of Eq. 4–5 is the distance between the actual state and the satu-
+rated liquid state, and the denominator is the length of the entire horizontal
+line that connects the saturated liquid and saturated vapor states. A state of
+50 percent quality lies in the middle of this horizontal line.
+The analysis given above can be repeated for internal energy and enthalpy
+with the following results:
+(4–6)
+(4–7)
+All the results are of the same format, and they can be summarized in a sin-
+gle equation as
+where y is v, u, or h. The subscript “avg” (for “average”) is usually dropped
+for simplicity. The values of the average properties of the mixtures are
+always between the values of the saturated liquid and the saturated vapor
+properties (Fig. 4–37). That is,
+Finally, all the saturated-mixture states are located under the saturation
+curve, and to analyze saturated mixtures, all we need are saturated liquid
+and saturated vapor data (Tables A–4 and A–5 in the case of water).
+yf  yavg  yg
+yavg  yf  xyfg
+havg  hf  xhfg  
+1kJ>kg2
+uavg  uf  xufg  
+1kJ>kg2
+x 
+vavg  vf
+vfg
+vavg  vf  xvfg  
+1m3>kg2
+vavg  11  x2vf  xvg
+mf  mt  mg ¡ mtvavg  1mt  mg2vf  mgvg
+V  mv ¡ mtvavg  mfvf  mgvg
+V  Vf  Vg
+128
+|
+Introduction to Thermodynamics and Heat Transfer
+vg
+v f
+Saturated liquid
+Saturated vapor
+Saturated
+liquid–vapor
+mixture
+≡
+avg
+v
+FIGURE 4–35
+A two-phase system can be treated as a
+homogeneous mixture for convenience.
+P or T
+vavg – vf
+A
+B
+AB
+AC
+x =
+C
+vfg
+vf
+v
+vg
+vavg
+FIGURE 4–36
+Quality is related to the horizontal
+distances on P-v and T-v diagrams.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+134
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+|
+129
+< < 
+Sat. liquid
+vf
+Sat. liquid
+vg
+P or T
+vf
+vg
+vg
+v
+v
+vf
+FIGURE 4–37
+The v value of a saturated
+liquid–vapor mixture lies between the
+vf and vg values at the specified T or P.
+EXAMPLE 4–4
+Pressure and Volume of a Saturated Mixture
+A rigid tank contains 10 kg of water at 90°C. If 8 kg of the water is in the
+liquid form and the rest is in the vapor form, determine (a) the pressure in
+the tank and (b) the volume of the tank.
+Solution
+A rigid tank contains a saturated mixture of water. The pressure
+and the volume of the tank are to be determined.
+Analysis
+(a) The state of the saturated liquid–vapor mixture is shown in 
+Fig. 4–38. Since the two phases coexist in equilibrium, we have a saturated
+mixture, and the pressure must be the saturation pressure at the given 
+temperature:
+(b) At 90°C, we have vf  0.001036 m3/kg and vg  2.3593 m3/kg (Table
+A–4). One way of finding the volume of the tank is to determine the volume
+occupied by each phase and then add them:
+Another way is to first determine the quality x, then the average specific vol-
+ume v, and finally the total volume:
+and
+Discussion
+The first method appears to be easier in this case since the
+masses of each phase are given. In most cases, however, the masses of each
+phase are not available, and the second method becomes more convenient.
+Also note that we have dropped the “avg” subscript for convenience.
+V  mv  110 kg2 10.473 m3>kg2  4.73 m3
+ 0.473 m3>kg
+ 0.001036 m3>kg  10.22 3 12.3593  0.0010362 m3>kg4
+v  vf  xvfg
+x 
+mg
+mt
+ 2 kg
+10 kg  0.2
+ 4.73 m3
+ 18 kg2 10.001036 m3>kg2  12 kg2 12.3593 m3>kg2
+V  Vf  Vg  mfvf  mgvg
+P  Psat @ 90°C  70.183 kPa  
+1Table A–42
+EXAMPLE 4–5
+Properties of Saturated Liquid–Vapor Mixture
+An 80-L vessel contains 4 kg of refrigerant-134a at a pressure of 160 kPa.
+Determine (a) the temperature, (b) the quality, (c) the enthalpy of the refrig-
+erant, and (d) the volume occupied by the vapor phase.
+Solution
+A vessel is filled with refrigerant-134a. Some properties of the
+refrigerant are to be determined.
+Analysis
+(a) The state of the saturated liquid–vapor mixture is shown in
+Fig. 4–39. At this point we do not know whether the refrigerant is in the
+compressed liquid, superheated vapor, or saturated mixture region. This can 
+T,°C
+90
+T
+mg
+ = 90°C
+ = 2 kg
+mf = 8 kg
+vf = 0.001036
+vg = 2.3593
+v, m3/kg
+P
+= 7
+0
+.
+183
+kPa
+FIGURE 4–38
+Schematic and T-v diagram for
+Example 4–4.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+135
+© The McGraw−Hill 
+Companies, 2008
+Property tables are also available for saturated solid–vapor mixtures.
+Properties of saturated ice–water vapor mixtures, for example, are listed in
+Table A–8. Saturated solid–vapor mixtures can be handled just as saturated
+liquid–vapor mixtures.
+2
+Superheated Vapor
+In the region to the right of the saturated vapor line and at temperatures
+above the critical point temperature, a substance exists as superheated vapor.
+Since the superheated region is a single-phase region (vapor phase only),
+temperature and pressure are no longer dependent properties and they can
+conveniently be used as the two independent properties in the tables. The
+format of the superheated vapor tables is illustrated in Fig. 4–40.
+In these tables, the properties are listed against temperature for selected
+pressures starting with the saturated vapor data. The saturation temperature
+is given in parentheses following the pressure value.
+130
+|
+Introduction to Thermodynamics and Heat Transfer
+be determined by comparing a suitable property to the saturated liquid and
+saturated vapor values. From the information given, we determine the spe-
+cific volume:
+At 160 kPa, we read
+(Table A–12)
+Obviously, vf  v  vg, and the refrigerant is in the saturated mixture region.
+Thus, the temperature must be the saturation temperature at the specified
+pressure:
+(b) The quality is determined from
+(c) At 160 kPa, we also read from Table A–12 that hf  31.21 kJ/kg and hfg 
+209.90 kJ/kg. Then,
+(d) The mass of the vapor is
+and the volume occupied by the vapor phase is
+Discussion
+The rest of the volume (2.5 L) is occupied by the liquid.
+Vg  mgvg  10.628 kg2 10.12348 m3>kg2  0.0775 m3 1or 77.5 L2
+mg  xmt  10.1572 14 kg2  0.628 kg
+ 64.2 kJ>kg
+ 31.21 kJ>kg  10.1572 1209.90 kJ>kg2
+h  hf  xhfg
+x 
+v  vf
+vfg
+
+0.02  0.0007437
+0.12348  0.0007437  0.157
+T  Tsat @ 160 kPa  15.60°C
+vg  0.12348 m3>kg
+vf  0.0007437 m3>kg
+v  V
+m  0.080 m3
+4 kg
+ 0.02 m3>kg
+P, kPa
+vf = 0.0007437
+P = 160 kPa
+T = 15.60C
+m = 4 kg
+160
+vg = 0.12348
+hf = 31.21
+hg = 241.11
+h, kJ/kg
+R-134a
+v, m3/kg
+FIGURE 4–39
+Schematic and P-v diagram for
+Example 4–5.
+m3/kg
+P = 0.5 MPa (151.83°C)
+P = 0.1 MPa (99.61°C)
+T,°C
+kJ/kg
+kJ/kg
+h
+u
+Sat.
+100
+150
+1300
+Sat.
+200
+250
+…
+1.6941
+1.6959
+1.9367
+7.2605
+0.37483
+0.42503
+0.47443
+…
+2505.6
+2506.2
+2582.9
+4687.2
+2560.7
+2643.3
+2723.8
+…
+2675.0
+2675.8
+2776.6
+5413.3
+2748.1
+2855.8
+2961.0
+…
+v
+FIGURE 4–40
+A partial listing of Table A–6.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+136
+© The McGraw−Hill 
+Companies, 2008
+Compared to saturated vapor, superheated vapor is characterized by
+Lower pressures (P  Psat at a given T)
+Higher tempreatures (T  Tsat at a given P)
+Higher specific volumes (v  vg at a given P or T)
+Higher internal energies (u  ug at a given P or T)
+Higher enthalpies (h  hg at a given P or T)
+Chapter 4
+|
+131
+EXAMPLE 4–6
+Internal Energy of Superheated Vapor
+Determine the internal energy of water at 20 psia and 400°F.
+Solution
+The internal energy of water at a specified state is to be deter-
+mined.
+Analysis
+At 20 psia, the saturation temperature is 227.92°F. Since T 
+Tsat, the water is in the superheated vapor region. Then the internal energy at
+the given temperature and pressure is determined from the superheated
+vapor table (Table A–6E) to be
+Discussion
+In problems like this, interpolation is usually required, since the
+tables do not list all probable combinations of temperature and pressure.
+u  1145.1 Btu>lbm
+EXAMPLE 4–7
+Temperature of Superheated Vapor
+Determine the temperature of water at a state of P  0.5 MPa and h 
+2890 kJ/kg.
+Solution
+The temperature of water at a specified state is to be determined.
+Analysis
+At 0.5 MPa, the enthalpy of saturated water vapor is hg  2748.1
+kJ/kg. Since h  hg, as shown in Fig. 4–41, we again have superheated
+vapor. Under 0.5 MPa in Table A–6 we read
+T, °C
+h, kJ/kg
+200
+2855.8
+250
+2961.0
+Obviously, the temperature is between 200 and 250°C. By linear interpola-
+tion it is determined to be
+Discussion
+It is also obvious from Fig. 4–41 that T  Tsat at the given 
+pressure.
+T  216.3°C
+3
+Compressed Liquid
+Compressed liquid tables are not as commonly available, and Table A–7 is
+the only compressed liquid table in this text. The format of Table A–7 is very
+much like the format of the superheated vapor tables. One reason for the lack
+of compressed liquid data is the relative independence of compressed liquid
+properties from pressure. Variation of properties of compressed liquid with
+pressure is very mild. Increasing the pressure 100 times often causes proper-
+ties to change less than 1 percent.
+h
+T
+0.5 MPa
+h > hg
+hg
+FIGURE 4–41
+At a specified P, superheated vapor
+exists at a higher h than the saturated
+vapor (Example 4–7).
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+137
+© The McGraw−Hill 
+Companies, 2008
+In general, a compressed liquid (also called a subcooled liquid) is charac-
+terized by
+Higher pressures (P  Psat at a given T)
+Lower tempreatures (T  Tsat at a given P)
+Lower specific volumes (v  vf at a given P or T)
+Lower internal energies (u  uf at a given P or T)
+Lower enthalpies (h  hf at a given P or T)
+But unlike superheated vapor, the compressed liquid properties are not
+much different from the corresponding saturated liquid values.
+In the absence of compressed liquid data, a general approximation is to
+treat compressed liquid as saturated liquid at the given temperature (Fig.
+4–42). This is because the compressed liquid properties depend on tempera-
+ture much more strongly than they do on pressure. Thus,
+y ≅ yf @ T
+(4–8)
+for compressed liquids, where y is v, u, or h. Of these three properties, the
+property whose value is most sensitive to variations in the pressure is the
+enthalpy h. Although the above approximation results in negligible error in
+v and u, the error in h may reach undesirable levels. However, the error in h
+at low to moderate pressures and temperatures can be reduced significantly
+by evaluating it from
+h ≅ hf @ T  vf @ T (P  Psat @T)
+(4–9)
+instead of taking it to be just hf. Note, however, that the approximation in
+Eq. 4–9 does not yield any significant improvement at moderate to high
+temperatures and pressures, and it may even backfire and result in greater
+error due to overcorrection at very high temperatures and pressures (see
+Kostic, Ref. 4).
+132
+|
+Introduction to Thermodynamics and Heat Transfer
+Given: P and T
+~=vf @T
+u
+uf @T
+=~
+h
+hf @T
+=~
+v
+FIGURE 4–42
+A compressed liquid may be
+approximated as a saturated liquid at
+the given temperature.
+u
+T, °C
+5 MPa
+T = 80°C
+P= 5 MPa
+80
+u ≅ uf @ 80°C
+FIGURE 4–43
+Schematic and T-u diagram for
+Example 4–8.
+EXAMPLE 4–8
+Approximating Compressed Liquid 
+as Saturated Liquid
+Determine the internal energy of compressed liquid water at 80°C and 
+5 MPa, using (a) data from the compressed liquid table and (b) saturated
+liquid data. What is the error involved in the second case?
+Solution
+The exact and approximate values of the internal energy of liquid
+water are to be determined.
+Analysis
+At 80°C, the saturation pressure of water is 47.416 kPa, and since
+5 MPa  Psat, we obviously have compressed liquid, as shown in Fig. 4–43.
+(a) From the compressed liquid table (Table A–7)
+(b) From the saturation table (Table A–4), we read
+The error involved is
+Discussion
+Here, P is more than 100 times greater than Psat, yet the error
+in u is less than 1 percent.
+334.97  333.82
+333.82
+
+ 100  0.34%
+u  uf @ 80°C  334.97 kJ>kg
+P  5 MPa
+T  80°C f
+u  333.82 kJ>kg
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+138
+© The McGraw−Hill 
+Companies, 2008
+Reference State and Reference Values
+The values of u, h, and s cannot be measured directly, and they are calcu-
+lated from measurable properties using the relations between thermody-
+namic properties. However, those relations give the changes in properties,
+not the values of properties at specified states. Therefore, we need to choose
+a convenient reference state and assign a value of zero for a convenient
+property or properties at that state. For water, the state of saturated liquid at
+0.01°C is taken as the reference state, and the internal energy and entropy
+are assigned zero values at that state. For refrigerant-134a, the state of satu-
+rated liquid at 40°C is taken as the reference state, and the enthalpy and
+entropy are assigned zero values at that state. Note that some properties may
+have negative values as a result of the reference state chosen.
+It should be mentioned that sometimes different tables list different values
+for some properties at the same state as a result of using a different reference
+state. However, in thermodynamics we are concerned with the changes in
+properties, and the reference state chosen is of no consequence in calcula-
+tions as long as we use values from a single consistent set of tables or charts.
+Chapter 4
+|
+133
+EXAMPLE 4–9
+The Use of Steam Tables to Determine Properties
+Determine the missing properties and the phase descriptions in the following
+table for water:
+T, °C
+P, kPa
+u, kJ/kg
+x
+Phase description
+(a)
+200
+0.6
+(b) 
+125
+1600
+(c)
+1000
+2950
+(d)
+75
+500
+(e)
+850
+0.0
+Solution
+Properties and phase descriptions of water are to be determined
+at various states.
+Analysis
+(a) The quality is given to be x  0.6, which implies that 60 per-
+cent of the mass is in the vapor phase and the remaining 40 percent is in
+the liquid phase. Therefore, we have saturated liquid–vapor mixture at a
+pressure of 200 kPa. Then the temperature must be the saturation tempera-
+ture at the given pressure:
+At 200 kPa, we also read from Table A–5 that uf  504.50 kJ/kg and ufg 
+2024.6 kJ/kg. Then the average internal energy of the mixture is
+(b) This time the temperature and the internal energy are given, but we do
+not know which table to use to determine the missing properties because we
+have no clue as to whether we have a saturated mixture, compressed liquid,
+or superheated vapor. To determine the region we are in, we first go to the
+ 1719.26 kJ>kg
+ 504.50 kJ>kg  10.62 12024.6 kJ>kg2
+u  uf  xufg
+T  Tsat @ 200 kPa  120.21°C  
+1Table A–52
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+139
+© The McGraw−Hill 
+Companies, 2008
+134
+|
+Introduction to Thermodynamics and Heat Transfer
+saturation table (Table A–4) and determine the uf and ug values at the given
+temperature. At 125°C, we read uf  524.83 kJ/kg and ug  2534.3 kJ/kg.
+Next we compare the given u value to these uf and ug values, keeping in
+mind that
+In our case the given u value is 1600, which falls between the uf and ug val-
+ues at 125°C. Therefore, we have a saturated liquid–vapor mixture. Then the
+pressure must be the saturation pressure at the given temperature:
+The quality is determined from
+The criteria above for determining whether we have a compressed liquid,
+saturated mixture, or superheated vapor can also be used when enthalpy h or
+specific volume v is given instead of internal energy u, or when pressure is
+given instead of temperature.
+(c) This is similar to case (b), except pressure is given instead of temperature.
+Following the argument given above, we read the uf and ug values at the spec-
+ified pressure. At 1 MPa, we have uf  761.39 kJ/kg and ug  2582.8 kJ/kg.
+The specified u value is 2950 kJ/kg, which is greater than the ug value at
+1 MPa. Therefore, we have a superheated vapor, and the temperature at this
+state is determined from the superheated vapor table by interpolation to be
+We would leave the quality column blank or write “NA” (not applicable) in
+this case since quality has no meaning for a superheated vapor.
+(d) In this case the temperature and pressure are given, but again we cannot
+tell which table to use to determine the missing properties because we do
+not know whether we have a saturated mixture, compressed liquid, or super-
+heated vapor. To determine the region we are in, we go to the saturation
+table (Table A–5) and determine the saturation temperature value at the
+given pressure. At 500 kPa, we have Tsat  151.83°C. We then compare the
+given T value to this Tsat value, keeping in mind that
+In our case, the given T value is 75°C, which is less than the Tsat value at
+the specified pressure. Therefore, we have a compressed liquid (Fig. 4–44),
+and normally we would determine the internal energy value from the com-
+pressed liquid table. But in this case the given pressure is much lower than
+the lowest pressure value in the compressed liquid table (which is 5 MPa),
+and therefore we are justified to treat the compressed liquid as saturated liq-
+uid at the given temperature (not pressure):
+u  uf @ 75°C  313.99 kJ>kg  
+1Table A–42
+ if  
+T 7 Tsat @ given P  
+we have a superheated vapor
+ if  
+T  Tsat @ given P  
+we have a saturated mixture
+ if  
+T 6 Tsat @ given P  
+we have a compressed liquid
+T  395.2°C  
+1Table A–62
+x 
+u  uf
+ufg
+ 1600  524.83
+2009.5
+ 0.535
+P  Psat @ 125°C  232.23 kPa  
+1Table A–42
+ if  
+u 7 ug  
+ we have a superheated vapor
+ if  
+uf  u  ug  
+ we have a saturated mixture
+ if  
+u 6 uf  
+ we have a compressed liquid
+u
+T, °C
+P = 500 kPa
+75
+151.83
+u = uf @ 75°C
+   ~
+FIGURE 4–44
+At a given P and T, a pure substance
+exists as a compressed liquid if 
+T  Tsat @ P.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+140
+© The McGraw−Hill 
+Companies, 2008
+4–6
+■THE IDEAL-GAS EQUATION OF STATE
+Property tables provide very accurate information about the properties, but
+they are bulky and vulnerable to typographical errors. A more practical and
+desirable approach would be to have some simple relations among the prop-
+erties that are sufficiently general and accurate.
+Any equation that relates the pressure, temperature, and specific volume
+of a substance is called an equation of state. Property relations that involve
+other properties of a substance at equilibrium states are also referred to as
+equations of state. There are several equations of state, some simple and
+others very complex. The simplest and best-known equation of state for
+substances in the gas phase is the ideal-gas equation of state. This equation
+predicts the P-v-T behavior of a gas quite accurately within some properly
+selected region.
+Gas and vapor are often used as synonymous words. The vapor phase of a
+substance is customarily called a gas when it is above the critical tempera-
+ture. Vapor usually implies a gas that is not far from a state of condensation.
+In 1662, Robert Boyle, an Englishman, observed during his experiments
+with a vacuum chamber that the pressure of gases is inversely proportional
+to their volume. In 1802, Frenchmen J. Charles and J. Gay-Lussac experi-
+mentally determined that at low pressures the volume of a gas is propor-
+tional to its temperature. That is,
+or
+(4–10)
+where the constant of proportionality R is called the gas constant. Equation
+4–10 is called the ideal-gas equation of state, or simply the ideal-gas rela-
+tion, and a gas that obeys this relation is called an ideal gas (formerly, it
+had been called a perfect gas). In this equation, P is the absolute pressure,
+T is the absolute temperature, and v is the specific volume.
+The gas constant R is different for each gas (Fig. 4–45) and is determined
+from
+where Ru is the universal gas constant and M is the molar mass (also
+R  Ru
+M  
+1kJ>kg # K or kPa # m3>kg # K2
+Pv  RT
+P  Ra T
+v b
+Chapter 4
+|
+135
+We would leave the quality column blank or write “NA” in this case since
+quality has no meaning in the compressed liquid region.
+(e) The quality is given to be x  0, and thus we have saturated liquid at the
+specified pressure of 850 kPa. Then the temperature must be the saturation
+temperature at the given pressure, and the internal energy must have the
+saturated liquid value:
+Discussion
+You would do well to practice “ﬁlling in the blanks” for other
+cases.
+u  uf @ 850 kPa  731.00 kJ>kg  
+1Table A–52
+T  Tsat @ 850 kPa  172.94°C
+Substance
+0.2870
+2.0769
+0.2081
+0.2968
+Air
+Helium
+Argon
+Nitrogen
+R, kJ/kg·K
+FIGURE 4–45
+Different substances have different gas
+constants.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+141
+© The McGraw−Hill 
+Companies, 2008
+called molecular weight) of the gas. The constant Ru is the same for all sub-
+stances, and its value is
+(4–11)
+The molar mass M can simply be defined as the mass of one mole (also
+called a gram-mole, abbreviated gmol) of a substance in grams, or the mass
+of one kmol (also called a kilogram-mole, abbreviated kgmol) in kilograms.
+In English units, it is the mass of 1 lbmol in lbm. Notice that the molar
+mass of a substance has the same numerical value in both unit systems
+because of the way it is defined. When we say the molar mass of nitrogen is
+28, it simply means the mass of 1 kmol of nitrogen is 28 kg, or the mass of
+1 lbmol of nitrogen is 28 lbm. That is, M  28 kg/kmol  28 lbm/lbmol.
+The mass of a system is equal to the product of its molar mass M and the
+mole number (number of moles) N:
+(4–12)
+The values of R and M for several substances are given in Table A–1.
+The ideal-gas equation of state can be written in several different forms:
+(4–13)
+(4–14)
+(4–15)
+where 
+is the molar specific volume, that is, the volume per unit mole (in
+m3/kmol or ft3/lbmol). A bar above a property denotes values on a unit-mole
+basis throughout this text (Fig. 4–46).
+By writing Eq. 4–13 twice for a fixed mass and simplifying, the proper-
+ties of an ideal gas at two different states are related to each other by
+(4–16)
+An ideal gas is an imaginary substance that obeys the relation Pv  RT
+(Fig. 4–47). It has been experimentally observed that the ideal-gas relation
+given closely approximates the P-v-T behavior of real gases at low densi-
+ties. At low pressures and high temperatures, the density of a gas decreases,
+and the gas behaves as an ideal gas under these conditions. What constitutes
+low pressure and high temperature is explained later.
+In the range of practical interest, many familiar gases such as air, nitro-
+gen, oxygen, hydrogen, helium, argon, neon, krypton, and even heavier
+gases such as carbon dioxide can be treated as ideal gases with negligible
+error (often less than 1 percent). Dense gases such as water vapor in steam
+power plants and refrigerant vapor in refrigerators, however, should not be
+treated as ideal gases. Instead, the property tables should be used for these
+substances.
+P1V1
+T1
+ P2V2
+T2
+v
+V  Nv ¡ Pv  RuT
+mR  1MN2R  NRu ¡ PV  NRuT
+V  mv ¡ PV  mRT
+m  MN  
+1kg2
+8.31447 kJ>kmol # K
+8.31447 kPa # m3>kmol # K
+0.0831447 bar # m3>kmol # K
+1.98588 Btu>lbmol # R
+10.7316 psia # ft3>lbmol # R
+1545.37 ft # lbf>lbmol # R
+136
+|
+Introduction to Thermodynamics and Heat Transfer
+Per unit mass
+v, m3/kg
+, kJ/kg
+, kJ/kg
+u
+h
+Per unit mole
+v, m3/kmol
+, kJ/kmol
+, kJ/kmol
+u
+h
+FIGURE 4–46
+Properties per unit mole (or kmol) are
+denoted with a bar on the top.
+FIGURE 4–47
+The ideal-gas relation often is not
+applicable to real gases; thus, care
+should be exercised when using it. 
+© Reprinted with special permission of King
+Features Syndicate.
+789
+Ru 
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+142
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+|
+137
+6 m
+5 m
+4 m
+AIR
+P =
+T =
+m =
+ 100 kPa
+ 25°C
+ ?
+FIGURE 4–48
+Schematic for Example 4–10.
+EXAMPLE 4–10
+Mass of Air in a Room
+Determine the mass of the air in a vacant room whose dimensions are 4 m 
+5 m 
+ 6 m at 100 kPa and 25°C.
+Solution
+The mass of air in a room is to be determined.
+Analysis
+A sketch of the room is given in Fig. 4–48. Air at specified condi-
+tions can be treated as an ideal gas. From Table A–1, the gas constant of air
+is R  0.287 kPa · m3/kg · K, and the absolute temperature is T  25°C 
+273  298 K. The volume of the room is
+The mass of air in the room is determined from the ideal-gas relation to be
+Discussion
+This is about the same mass as two average men!
+m  PV
+RT 
+1100 kPa2 1120 m32
+10.287 kPa # m3>kg # K2 1298 K2  140.3 kg
+V  14 m2 15 m2 16 m2  120 m3
+Is Water Vapor an Ideal Gas?
+This question cannot be answered with a simple yes or no. The error
+involved in treating water vapor as an ideal gas is calculated and plotted in
+Fig. 4–49. It is clear from this figure that at pressures below 10 kPa, water
+vapor can be treated as an ideal gas, regardless of its temperature, with neg-
+ligible error (less than 0.1 percent). At higher pressures, however, the ideal-
+gas assumption yields unacceptable errors, particularly in the vicinity of the
+critical point and the saturated vapor line (over 100 percent error). There-
+fore, in air-conditioning applications, the water vapor in the air can be
+treated as an ideal gas with essentially no error since the pressure of the
+water vapor is very low. In steam power plant applications, however, the
+pressures involved are usually very high; therefore, ideal-gas relations
+should not be used.
+4–7
+■COMPRESSIBILITY FACTOR—A MEASURE 
+OF DEVIATION FROM IDEAL-GAS BEHAVIOR
+The ideal-gas equation is very simple and thus very convenient to use. How-
+ever, as illustrated in Fig. 4–49, gases deviate from ideal-gas behavior sig-
+nificantly at states near the saturation region and the critical point. This
+deviation from ideal-gas behavior at a given temperature and pressure can
+accurately be accounted for by the introduction of a correction factor called
+the compressibility factor Z defined as
+(4–17)
+or
+(4–18)
+Pv  ZRT
+Z  Pv
+RT
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+143
+© The McGraw−Hill 
+Companies, 2008
+It can also be expressed as
+(4–19)
+where videal  RT/P. Obviously, Z  1 for ideal gases. For real gases Z can
+be greater than or less than unity (Fig. 4–50). The farther away Z is from
+unity, the more the gas deviates from ideal-gas behavior.
+We have said that gases follow the ideal-gas equation closely at low pres-
+sures and high temperatures. But what exactly constitutes low pressure or
+high temperature? Is 100°C a low temperature? It definitely is for most
+substances but not for air. Air (or nitrogen) can be treated as an ideal gas at
+this temperature and atmospheric pressure with an error under 1 percent.
+This is because nitrogen is well over its critical temperature (147°C) and
+away from the saturation region. At this temperature and pressure, however,
+most substances would exist in the solid phase. Therefore, the pressure or
+temperature of a substance is high or low relative to its critical temperature
+or pressure.
+Z  vactual
+videal
+138
+|
+Introduction to Thermodynamics and Heat Transfer
+Z = 1
+Z
+> 1
+= 1
+< 1
+IDEAL
+GAS
+REAL
+GASES
+FIGURE 4–50
+The compressibility factor is unity for
+ideal gases.
+v, m3/kg
+T, °C
+0
+100
+200
+300
+400
+500
+600
+100
+10
+1
+0.1
+0.01
+0.001
+0.0
+0.0
+1.6
+0.0
+0.0
+0.5
+0.0
+0.0
+0.2
+0.0
+0.0
+0.1
+0.0
+0.0
+0.1
+0.0
+0.0
+0.5
+2.4
+5.0
+10.8
+17.3
+0.8
+4.1
+20.8
+37.1
+8.8
+1.3
+7.4
+17.6
+271.0
+56.2
+2.6
+16.7
+152.7
+49.5
+25.7
+6.0
+0.0
+20 MPa
+10 MPa
+5 MPa
+1 MPa
+100 kPa
+10 kPa
+0.8 kPa
+0.1
+7.6
+30 MPa
+I D E A L       G A S
+0.0
+FIGURE 4–49
+Percentage of error to one decimal
+place ([|vtable  videal|/vtable] 
+ 100)
+involved in assuming steam to be 
+an ideal gas, and the region where
+steam can be treated as an ideal gas
+with less than 1 percent error.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+144
+© The McGraw−Hill 
+Companies, 2008
+Gases behave differently at a given temperature and pressure, but they
+behave very much the same at temperatures and pressures normalized with
+respect to their critical temperatures and pressures. The normalization is
+done (always using absolute pressure and temperature) as
+(4–20)
+Here PR is called the reduced pressure and TR the reduced temperature.
+The Z factor for all gases is approximately the same at the same reduced
+pressure and temperature. This is called the principle of corresponding
+states. In Fig. 4–51, the experimentally determined Z values are plotted
+against PR and TR for several gases. The gases seem to obey the principle of
+corresponding states reasonably well. By curve-fitting all the data, we
+PR  P
+Pcr and TR  T
+Tcr
+Chapter 4
+|
+139
+0.1
+1.1
+7.0
+0
+1.0
+0.9
+0.8
+0.7
+0.6
+0.5
+0.4
+0.3
+0.2
+Z = Pv
+RT
+Legend:
+Methane
+Ethylene
+Ethane
+Propane
+n-Butane
+Iso-pentane
+n-Heptane
+Nitrogen
+Carbon dioxide
+Water
+Average curve based on data on
+hydrocarbons
+6.5
+6.0
+5.5
+5.0
+4.5
+4.0
+3.5
+3.0
+2.5
+2.0
+1.5
+1.0
+0.5
+TR = 2.00
+TR = 1.50
+TR = 1.30
+TR = 1.20
+TR = 1.10
+TR = 1.00
+Reduced pressure PR
+FIGURE 4–51
+Comparison of Z factors for various gases.
+Source: Gour-Jen Su, “Modified Law of Corresponding States,” Ind. Eng. Chem. (international ed.) 38 (1946), p. 803.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+145
+© The McGraw−Hill 
+Companies, 2008
+obtain the generalized compressibility chart that can be used for all gases
+(Fig. A–28).
+The following observations can be made from the generalized compress-
+ibility chart:
+1. At very low pressures (PR  1), a gas behaves as an ideal gas regard-
+less of temperature (Fig. 4–52),
+2. At high temperatures (TR  2), ideal-gas behavior can be approximated
+with good accuracy regardless of pressure (except when PR  1).
+3. The deviation of a gas from ideal-gas behavior is greatest in the vicinity
+of the critical point (Fig. 4–53).
+140
+|
+Introduction to Thermodynamics and Heat Transfer
+P
+0
+IDEAL
+GAS
+REAL
+GAS
+as
+FIGURE 4–52
+At very low pressures, all gases
+approach ideal-gas behavior
+(regardless of their temperature).
+T
+C
+Nonideal-gas
+behavior
+Ideal-gas
+behavior
+Ideal-gas
+behavior
+v
+FIGURE 4–53
+Gases deviate from the ideal-gas
+behavior the most in the neighborhood
+of the critical point.
+EXAMPLE 4–11
+The Use of Generalized Charts
+Determine the specific volume of refrigerant-134a at 1 MPa and 50°C, using
+(a) the ideal-gas equation of state and (b) the generalized compressibility
+chart. Compare the values obtained to the actual value of 0.021796 m3/kg
+and determine the error involved in each case.
+Solution
+The specific volume of refrigerant-134a is to be determined
+assuming ideal- and nonideal-gas behavior.
+Analysis
+The gas constant, the critical pressure, and the critical tempera-
+ture of refrigerant-134a are determined from Table A–1 to be
+(a) The specific volume of refrigerant-134a under the ideal-gas assumption
+is
+Therefore, treating the refrigerant-134a vapor as an ideal gas would result in
+an error of (0.026325  0.021796)/0.021796  0.208, or 20.8 percent in
+this case.
+(b) To determine the correction factor Z from the compressibility chart, we
+first need to calculate the reduced pressure and temperature:
+Thus
+Discussion
+The error in this result is less than 2 percent. Therefore, in the
+absence of tabulated data, the generalized compressibility chart can be used
+with confidence.
+v  Zvideal  10.842 10.026325 m3>kg2  0.022113 m3>kg
+PR  P
+Pcr
+
+1 MPa
+4.059 MPa  0.246
+TR  T
+Tcr
+ 323 K
+374.2 K  0.863
+∂ Z  0.84
+v  RT
+P 
+10.0815 kPa # m3>kg # K2 1323 K2
+1000 kPa
+ 0.026325 m3>kg
+Tcr  374.2 K
+Pcr  4.059 MPa
+R  0.0815 kPa # m3>kg # K
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+146
+© The McGraw−Hill 
+Companies, 2008
+When P and v, or T and v, are given instead of P and T, the generalized
+compressibility chart can still be used to determine the third property, but it
+would involve tedious trial and error. Therefore, it is necessary to define one
+more reduced property called the pseudo-reduced specific volume vR as
+(4–21)
+Note that vR is defined differently from PR and TR. It is related to Tcr and Pcr
+instead of vcr. Lines of constant vR are also added to the compressibility
+charts, and this enables one to determine T or P without having to resort to
+time-consuming iterations (Fig. 4–54).
+vR 
+vactual
+RTcr>Pcr
+Chapter 4
+|
+141
+(Fig. A–28)
+P
+PR = Pcr
+vR = RTcr/Pcr
+Z =…
+v
+FIGURE 4–54
+The compressibility factor can also be
+determined from a knowledge of PR
+and vR.
+H2O
+T = 600°F
+v = 0.51431 ft3/lbm
+P = ?
+FIGURE 4–55
+Schematic for Example 4–12.
+EXAMPLE 4–12
+Using Generalized Charts to Determine Pressure
+Determine the pressure of water vapor at 600°F and 0.51431 ft3/lbm, using
+(a) the steam tables, (b) the ideal-gas equation, and (c) the generalized com-
+pressibility chart.
+Solution
+The pressure of water vapor is to be determined in three different
+ways.
+Analysis
+A sketch of the system is given in Fig. 4–55. The gas constant,
+the critical pressure, and the critical temperature of steam are determined
+from Table A–1E to be
+(a) The pressure at the specified state is determined from Table A–6E to be
+This is the experimentally determined value, and thus it is the most
+accurate.
+(b) The pressure of steam under the ideal-gas assumption is determined
+from the ideal-gas relation to be
+Therefore, treating the steam as an ideal gas would result in an error of
+(1228  1000)/1000  0.228, or 22.8 percent in this case.
+(c) To determine the correction factor Z from the compressibility chart (Fig.
+A–28), we first need to calculate the pseudo-reduced specific volume and
+the reduced temperature:
+vR 
+vactual
+RTcr>Pcr
+
+10.51431 ft3>lbm2 13200 psia2
+10.5956 psia # ft3>lbm # R2 11164.8 R2  2.372
+TR  T
+Tcr
+ 1060 R
+1164.8 R  0.91
+∂
+PR  0.33
+P  RT
+v 
+10.5956 psia # ft3>lbm # R2 11060 R2
+0.51431 ft3>lbm
+ 1228 psia
+v  0.51431 ft3>lbm
+T  600°F
+f
+P  1000 psia
+Tcr  1164.8 R
+Pcr  3200 psia
+R  0.5956 psia # ft3>lbm # R
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+147
+© The McGraw−Hill 
+Companies, 2008
+4–8
+■OTHER EQUATIONS OF STATE
+The ideal-gas equation of state is very simple, but its range of applicability
+is limited. It is desirable to have equations of state that represent the P-v-T
+behavior of substances accurately over a larger region with no limitations.
+Such equations are naturally more complicated. Several equations have been
+proposed for this purpose (Fig. 4–57), but we shall discuss only three: the
+van der Waals equation because it is one of the earliest, the Beattie-Bridge-
+man equation of state because it is one of the best known and is reasonably
+accurate, and the Benedict-Webb-Rubin equation because it is one of the
+more recent and is very accurate.
+Van der Waals Equation of State
+The van der Waals equation of state was proposed in 1873, and it has two
+constants that are determined from the behavior of a substance at the critical
+point. It is given by
+(4–22)
+Van der Waals intended to improve the ideal-gas equation of state by
+including two of the effects not considered in the ideal-gas model: the inter-
+molecular attraction forces and the volume occupied by the molecules them-
+selves. The term a/v2 accounts for the intermolecular forces, and b accounts
+for the volume occupied by the gas molecules. In a room at atmospheric
+pressure and temperature, the volume actually occupied by molecules is
+only about one-thousandth of the volume of the room. As the pressure
+increases, the volume occupied by the molecules becomes an increasingly
+significant part of the total volume. Van der Waals proposed to correct this
+by replacing v in the ideal-gas relation with the quantity v  b, where b
+represents the volume occupied by the gas molecules per unit mass.
+The determination of the two constants appearing in this equation is based
+on the observation that the critical isotherm on a P-v diagram has a horizon-
+tal inflection point at the critical point (Fig. 4–58). Thus, the first and the
+second derivatives of P with respect to v at the critical point must be zero.
+That is,
+a 0P
+0v b
+TTcrconst
+ 0 and 
+a 02P
+0v2 b
+TTcrconst
+ 0
+aP  a
+v 2 b 1v  b2  RT
+142
+|
+Introduction to Thermodynamics and Heat Transfer
+Thus,
+Discussion
+Using the compressibility chart reduced the error from 22.8 to
+5.6 percent, which is acceptable for most engineering purposes (Fig. 4–56).
+A bigger chart, of course, would give better resolution and reduce the read-
+ing errors. Notice that we did not have to determine Z in this problem since
+we could read PR directly from the chart.
+P  PRPcr  10.332 13200 psia2  1056 psia
+Z chart           1056
+P, psia
+Exact             1000
+Ideal gas        1228
+(from Example 4-12)
+FIGURE 4–56
+Results obtained by using the
+compressibility chart are usually
+within a few percent of actual values.
+van der Waals
+Berthelet
+Redlich-Kwang
+Beattie-Bridgeman
+Benedict-Webb-Rubin
+Strobridge
+Virial
+FIGURE 4–57
+Several equations of state have been
+proposed throughout history.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+148
+© The McGraw−Hill 
+Companies, 2008
+By performing the differentiations and eliminating vcr, the constants a and b
+are determined to be
+(4–23)
+The constants a and b can be determined for any substance from the critical-
+point data alone (Table A–1).
+The accuracy of the van der Waals equation of state is often inadequate,
+but it can be improved by using values of a and b that are based on the
+actual behavior of the gas over a wider range instead of a single point.
+Despite its limitations, the van der Waals equation of state has a historical
+value in that it was one of the first attempts to model the behavior of real
+gases. The van der Waals equation of state can also be expressed on a unit-
+mole basis by replacing the v in Eq. 4–22 by 
+and the R in Eqs. 4–22 and
+4–23 by Ru.
+Beattie-Bridgeman Equation of State
+The Beattie-Bridgeman equation, proposed in 1928, is an equation of state
+based on five experimentally determined constants. It is expressed as
+(4–24)
+where
+(4–25)
+The constants appearing in the above equation are given in Table 4–4 for
+various substances. The Beattie-Bridgeman equation is known to be reason-
+ably accurate for densities up to about 0.8rcr, where rcr is the density of the
+substance at the critical point.
+Benedict-Webb-Rubin Equation of State
+Benedict, Webb, and Rubin extended the Beattie-Bridgeman equation in
+1940 by raising the number of constants to eight. It is expressed as
+(4–26)
+The values of the constants appearing in this equation are given in
+Table 4–4. This equation can handle substances at densities up to about
+2.5rcr. In 1962, Strobridge further extended this equation by raising the
+number of constants to 16 (Fig. 4–59).
+Virial Equation of State
+The equation of state of a substance can also be expressed in a series form
+as
+(4–27)
+P  RT
+v 
+a 1T2
+v 2
+
+b 1T2
+v 3
+
+c1T2
+v 4
+
+d1T2
+v 5
+ . . .
+P  RuT
+v
+ aB0RuT  A0  C0
+T 2 b 1
+v 2  bRuT  a
+v 3
+ aa
+v 6 
+c
+v 3T 2 a1  g
+v 2 beg>v 2
+A  A0a 1  a
+v b
+and B  B0a1  b
+v b
+P  RuT
+v 2 a 1 
+c
+v T 3 b 1v  B2  A
+v 2
+v
+a  27R 2T 2
+cr
+64Pcr  and b  RTcr
+8Pcr
+Chapter 4
+|
+143
+P
+Critical point
+Tcr = constant
+v
+FIGURE 4–58
+The critical isotherm of a pure
+substance has an inflection point at 
+the critical state.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+149
+© The McGraw−Hill 
+Companies, 2008
+This and similar equations are called the virial equations of state, and the
+coefficients a(T), b(T), c(T), and so on, that are functions of temperature
+alone are called virial coefficients. These coefficients can be determined
+experimentally or theoretically from statistical mechanics. Obviously, as the
+pressure approaches zero, all the virial coefficients vanish and the equation
+reduces to the ideal-gas equation of state. The P-v-T behavior of a substance
+can be represented accurately with the virial equation of state over a wider
+range by including a sufficient number of terms. The equations of state dis-
+cussed here are applicable to the gas phase of the substances only, and thus
+should not be used for liquids or liquid–vapor mixtures.
+Complex equations represent the P-v-T behavior of substances reasonably
+well and are very suitable for digital computer applications. For hand calcu-
+lations, however, it is suggested that the reader use the property tables or the
+simpler equations of state for convenience. This is particularly true for 
+specific-volume calculations since all the earlier equations are implicit in v
+and require a trial-and-error approach. The accuracy of the van der Waals,
+144
+|
+Introduction to Thermodynamics and Heat Transfer
+TABLE 4–4
+Constants that appear in the Beattie-Bridgeman and the Benedict-Webb-Rubin equations of state
+(a) When P is in kPa, v– is in m3/kmol, T is in K, and Ru  8.314 kPa · m3/kmol · K, the five constants in the Beattie-
+Bridgeman equation are as follows:
+Gas
+A0
+a
+B0
+b
+c
+Air
+131.8441
+0.01931
+0.04611
+0.001101
+4.34 
+ 104
+Argon, Ar 
+130.7802
+0.02328
+0.03931
+0.0
+5.99 
+ 104
+Carbon dioxide, CO2
+507.2836
+0.07132
+0.10476
+0.07235
+6.60 
+ 105
+Helium, He
+2.1886
+0.05984
+0.01400
+0.0
+40
+Hydrogen, H2
+20.0117
+0.00506
+0.02096
+0.04359
+504
+Nitrogen, N2
+136.2315
+0.02617
+0.05046
+0.00691
+4.20 
+ 104
+Oxygen, O2
+151.0857
+0.02562
+0.04624
+0.004208
+4.80 
+ 104
+Source: Gordon J. Van Wylen and Richard E. Sonntag, Fundamentals of Classical Thermodynamics, English/SI Version, 3rd ed. (New York: John Wiley & Sons,
+1986), p. 46, table 4.3.
+(b) When P is in kPa, v– is in m3/kmol, T is in K, and Ru  8.314 kPa · m3/kmol · K, the eight constants in the Benedict-
+Webb-Rubin equation are as follows:
+Gas
+a
+A0
+b
+B0
+c
+C0
+a
+g
+n-Butane, 
+190.68
+1021.6
+0.039998
+0.12436
+3.205 
+ 107
+1.006 
+ 108
+1.101 
+ 103
+0.0340
+C4H10
+Carbon
+dioxide, CO2
+13.86
+277.30
+0.007210
+0.04991
+1.511 
+ 106
+1.404 
+ 107
+8.470 
+ 105
+0.00539
+Carbon
+monoxide, CO
+3.71
+135.87
+0.002632
+0.05454
+1.054 
+ 105
+8.673 
+ 105
+1.350 
+ 104
+0.0060
+Methane, CH4
+5.00
+187.91
+0.003380
+0.04260
+2.578 
+ 105
+2.286 
+ 106
+1.244 
+ 104
+0.0060
+Nitrogen, N2
+2.54
+106.73
+0.002328
+0.04074
+7.379 
+ 104
+8.164 
+ 105
+1.272 
+ 104
+0.0053
+Source: Kenneth Wark, Thermodynamics, 4th ed. (New York: McGraw-Hill, 1983), p. 815, table A-21M. Originally published in H. W. Cooper and J. C.
+Goldfrank, Hydrocarbon Processing 46, no. 12 (1967), p. xxx.
+van der Waals: 2 constants.
+Accurate over a limited range.
+Strobridge: 16 constants.
+More suitable for
+computer calculations.
+Virial: may vary.
+Accuracy depends on the
+number of terms used.
+Beattie-Bridgeman: 5 constants.
+Accurate for     < 0.8• cr.
+ρ
+Benedict-Webb-Rubin: 8 constants.
+Accurate for     < 2.5• cr.
+ρ
+FIGURE 4–59
+Complex equations of state represent
+the P-v-T behavior of gases more
+accurately over a wider range.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+150
+© The McGraw−Hill 
+Companies, 2008
+Beattie-Bridgeman, and Benedict-Webb-Rubin equations of state is illus-
+trated in Fig. 4–60. It is apparent from this figure that the Benedict-Webb-
+Rubin equation of state is usually the most accurate.
+Chapter 4
+|
+145
+v, m3/kmol
+T, K
+300
+200
+100
+0
+100
+10
+1
+0.1
+0.01
+20.7%
+14.1%
+2.1%
+11.6%
+6.3%
+1.2%
+3.2%
+0.1%
+1.0%
+0.4%
+0.1%
+0.4%
+0.1%
+0.0%
+0.2%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+5.7%
+59.3%
+18.7%
+15.2%
+74.5%
+51.0%
+7.9%
+0.7%
+5.2%
+5.2%
+0.6%
+3.7%
+3.3%
+0.4%
+2.5%
+1.6%
+0.2%
+1.3%
+0.8%
+0.1%
+0.8%
+0.4%
+0.1%
+0.3%
+>100%
+>100%
+>100%
+0.9%
+0.1%
+0.1%
+0.4%
+0.1%
+0.1%
+0.1 MPa
+0.2 MPa
+1 MPa
+2 MPa
+4 MPa
+10 MPa
+20 MPa
+0.0125 MPa
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.0%
+0.1%
+0.0%
+0.0%
+0.5%
+0.0%
+0.0%
+1.0%
+0.1%
+0.1%
+1.9%
+0.1%
+0.1%
+4.2%
+0.1%
+0.2%
+4.7%
+0.2%
+0.2%
+0.1%
+0.0%
+0.0%
+0.1%
+0.0%
+0.0%
+0.5%
+0.0%
+0.0%
+0.5%
+0.1%
+0.0%
+1.1%
+0.1%
+0.0%
+2.3%
+0.1%
+0.0%
+5.3%
+0.1%
+0.1%
+3.7%
+0.1%
+0.4%
+1.2%
+0.1%
+0.1%
+2.8%
+0.1%
+0.1%
+6.7%
+0.7%
+0.1%
+2.9%
+0.3%
+0.7%
+Van der Waals (top)
+Beattie-Bridgeman (middle)
+Benedict-Webb-Rubin (bottom)
+FIGURE 4–60
+Percentage of error involved in various equations of state for nitrogen (% error  [(|vtable  vequation|)/vtable] 
+ 100).
+EXAMPLE 4–13
+Different Methods of Evaluating Gas Pressure
+Predict the pressure of nitrogen gas at T  175 K and v  0.00375 m3/kg
+on the basis of (a) the ideal-gas equation of state, (b) the van der Waals
+equation of state, (c) the Beattie-Bridgeman equation of state, and (d) the
+Benedict-Webb-Rubin equation of state. Compare the values obtained to the
+experimentally determined value of 10,000 kPa.
+Solution
+The pressure of nitrogen gas is to be determined using four differ-
+ent equations of state.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+151
+© The McGraw−Hill 
+Companies, 2008
+146
+|
+Introduction to Thermodynamics and Heat Transfer
+Properties
+The gas constant of nitrogen gas is 0.2968 kPa  m3/kg  K
+(Table A–1).
+Analysis
+(a) Using the ideal-gas equation of state, the pressure is found to be
+which is in error by 38.5 percent.
+(b) The van der Waals constants for nitrogen are determined from Eq. 4–23
+to be
+From Eq. 4–22,
+which is in error by 5.3 percent.
+(c) The constants in the Beattie-Bridgeman equation are determined from
+Table 4–4 to be
+Also, v–  Mv  (28.013 kg/mol)(0.00375 m3/kg)  0.10505 m3/kmol. Sub-
+stituting these values into Eq. 4–24, we obtain
+which is in error by 1.1 percent.
+(d) The constants in the Benedict-Webb-Rubin equation are determined from
+Table 4–4 to be
+Substituting these values into Eq. 4–26 gives
+which is in error by only 0.09 percent. Thus, the accuracy of the Benedict-
+Webb-Rubin equation of state is rather impressive in this case.
+Discussion
+Many modern computer codes (such as EES) have built-in prop-
+erty functions and eliminate the need for this kind of manual calculation.
+ 10,009 kPa
+ aa
+v 6 
+c
+v 3T 2 a1  g
+v 2 beg>v2
+P  RuT
+v
+ aB0RuT  A0  C0
+T 2 b 1
+v 2  bRuT  a
+v 3
+g  0.0053
+a  1.272 
+ 104
+C0  8.164 
+ 105
+c  7.379 
+ 104
+B0  0.04074
+b  0.002328
+A0  106.73
+a  2.54
+P  RuT
+v 2 a1 
+c
+vT 3 b 1v  B2  A
+v 2  10,110 kPa
+c  4.2 
+ 104
+B  0.05378
+A  102.29
+P 
+RT
+v  b  a
+v 2  9471 kPa
+b  0.00138 m3>kg
+a  0.175 m6 # kPa>kg2
+P  RT
+v 
+10.2968 kPa # m3>kg # K2 1175 K2
+0.00375 m3>kg
+ 13,851 kPa
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+152
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+|
+147
+A substance that has a fixed chemical composition through-
+out is called a pure substance. A pure substance exists in dif-
+ferent phases depending on its energy level. In the liquid
+phase, a substance that is not about to vaporize is called a
+compressed or subcooled liquid. In the gas phase, a substance
+that is not about to condense is called a superheated vapor.
+During a phase-change process, the temperature and pressure
+of a pure substance are dependent properties. At a given pres-
+sure, a substance changes phase at a fixed temperature, called
+the saturation temperature. Likewise, at a given temperature,
+the pressure at which a substance changes phase is called the
+saturation pressure. During a boiling process, both the liquid
+and the vapor phases coexist in equilibrium, and under this
+condition the liquid is called saturated liquid and the vapor
+saturated vapor.
+In a saturated liquid–vapor mixture, the mass fraction of
+vapor is called the quality and is expressed as
+Quality may have values between 0 (saturated liquid) and 1
+(saturated vapor). It has no meaning in the compressed liquid
+or superheated vapor regions. In the saturated mixture region,
+the average value of any intensive property y is determined
+from
+where f stands for saturated liquid and g for saturated vapor.
+In the absence of compressed liquid data, a general approx-
+imation is to treat a compressed liquid as a saturated liquid at
+the given temperature (not pressure),
+where y stands for v, u, or h.
+The state beyond which there is no distinct vaporization
+process is called the critical point. At supercritical pressures,
+a substance gradually and uniformly expands from the liquid
+to vapor phase. All three phases of a substance coexist in
+equilibrium at states along the triple line characterized by
+triple-line temperature and pressure. The compressed liquid
+has lower v, u, and h values than the saturated liquid at the
+same T or P. Likewise, superheated vapor has higher v, u,
+and h values than the saturated vapor at the same T or P.
+Any relation among the pressure, temperature, and specific
+volume of a substance is called an equation of state. The sim-
+plest and best-known equation of state is the ideal-gas equa-
+tion of state, given as
+where R is the gas constant. Caution should be exercised in
+using this relation since an ideal gas is a fictitious substance.
+Pv  RT
+y  yf @ T
+y  yf  xyfg
+x 
+mvapor
+mtotal
+SUMMARY
+Real gases exhibit ideal-gas behavior at relatively low pres-
+sures and high temperatures.
+The deviation from ideal-gas behavior can be properly
+accounted for by using the compressibility factor Z, defined
+as
+The Z factor is approximately the same for all gases at the
+same reduced temperature and reduced pressure, which are
+defined as
+where Pcr and Tcr are the critical pressure and temperature,
+respectively. This is known as the principle of corresponding
+states. When either P or T is unknown, it can be determined
+from the compressibility chart with the help of the pseudo-
+reduced specific volume, defined as
+The P-v-T behavior of substances can be represented more
+accurately by more complex equations of state. Three of the
+best known are
+van der Waals:
+where
+Beattie-Bridgeman:
+where
+Benedict-Webb-Rubin:
+where Ru is the universal gas constant and v– is the molar spe-
+cific volume.
+
+c
+v 3T 2 a1  g
+v 2 beg>v2
+P  RuT
+v
+ aB0RuT  A0  C0
+T 2 b 1
+v 2  bRuT  a
+v 3
+ aa
+v 6
+A  A0 a1  a
+v b
+and B  B0a1  b
+v b
+P  RuT
+v 2 a1 
+c
+v T 3 b 1v  B2  A
+v 2
+a  27R2T cr
+2
+64Pcr  and b  RTcr
+8Pcr
+aP  a
+v 2 b 1v  b2  RT
+vR 
+vactual
+RTcr>Pcr
+TR  T
+Tcr and PR  P
+Pcr
+Z  Pv
+RT or Z  vactual
+videal
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+153
+© The McGraw−Hill 
+Companies, 2008
+148
+|
+Introduction to Thermodynamics and Heat Transfer
+1. ASHRAE Handbook of Fundamentals. SI version.
+Atlanta, GA: American Society of Heating, Refrigerating,
+and Air-Conditioning Engineers, Inc., 1993.
+2. ASHRAE Handbook of Refrigeration. SI version. Atlanta,
+GA: American Society of Heating, Refrigerating, and Air-
+Conditioning Engineers, Inc., 1994.
+REFERENCES AND SUGGESTED READINGS
+3. A. Bejan. Advanced Engineering Thermodynamics.
+3rd ed. New York: Wiley, 2006.
+4. “M. Kostic. Analysis of Enthalpy Approximation for
+Compressed Liquid Water, Journal of Heat Transfer,
+Vol. 128, p. 421–426, May 2006.”
+PROBLEMS*
+Pure Substances, Phase-Change Processes, Property
+Diagrams
+4–1C
+A propane tank is ﬁlled with a mixture of liquid and
+vapor propane. Can the contents of this tank be considered a
+pure substance? Explain.
+4–2C
+What is the difference between saturated liquid and
+compressed liquid?
+4–3C
+What is the difference between saturated vapor and
+superheated vapor?
+4–4C
+Is there any difference between the intensive proper-
+ties of saturated vapor at a given temperature and the vapor
+of a saturated mixture at the same temperature?
+4–5C
+If the pressure of a substance is increased during a
+boiling process, will the temperature also increase or will it
+remain constant? Why?
+4–6C
+Why are the temperature and pressure dependent
+properties in the saturated mixture region?
+4–7C
+What is the difference between the critical point and
+the triple point?
+4–8C
+Is it possible to have water vapor at 10°C?
+4–9C
+A househusband is cooking beef stew for his family
+in a pan that is (a) uncovered, (b) covered with a light lid,
+and (c) covered with a heavy lid. For which case will the
+cooking time be the shortest? Why?
+4–10C
+How does the boiling process at supercritical pres-
+sures differ from the boiling process at subcritical pressures?
+Property Tables
+4–11C
+A perfectly fitting pot and its lid often stick after
+cooking, and it becomes very difficult to open the lid when
+the pot cools down. Explain why this happens and what you
+would do to open the lid.
+4–12C
+It is well known that warm air in a cooler environ-
+ment rises. Now consider a warm mixture of air and gasoline
+on top of an open gasoline can. Do you think this gas mixture
+will rise in a cooler environment?
+4–13C
+In 1775, Dr. William Cullen made ice in Scotland
+by evacuating the air in a water tank. Explain how that device
+works, and discuss how the process can be made more effi-
+cient.
+4–14C
+Does the amount of heat absorbed as 1 kg of satu-
+rated liquid water boils at 100°C have to be equal to the
+amount of heat released as 1 kg of saturated water vapor con-
+denses at 100°C?
+4–15C
+Does the reference point selected for the properties
+of a substance have any effect on thermodynamic analysis?
+Why?
+4–16C
+What is the physical significance of hfg? Can it be
+obtained from a knowledge of hf and hg? How?
+4–17C
+Is it true that it takes more energy to vaporize 1 kg
+of saturated liquid water at 100°C than it would at 120°C?
+4–18C
+What is quality? Does it have any meaning in the
+superheated vapor region?
+4–19C
+Which process requires more energy: completely
+vaporizing 1 kg of saturated liquid water at 1 atm pressure or
+completely vaporizing 1 kg of saturated liquid water at 8 atm
+pressure?
+4–20C
+Does hfg change with pressure? How?
+4–21C
+Can quality be expressed as the ratio of the volume
+occupied by the vapor phase to the total volume? Explain.
+4–22C
+In the absence of compressed liquid tables, how is
+the specific volume of a compressed liquid at a given P and T
+determined?
+*Problems designated by a “C” are concept questions, and students
+are encouraged to answer them all. Problems designated by an “E”
+are in English units, and the SI users can ignore them. Problems with
+the 
+icon are solved using EES, and complete solutions together
+with parametric studies are included on the enclosed DVD. Problems
+with the 
+icon are comprehensive in nature, and are intended to be
+solved with a computer, preferably using the EES software that
+accompanies this text.
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+154
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+|
+149
+4–23
+Complete this table for H2O:
+T, °C
+P, kPa
+v, m3/kg
+Phase description
+50
+4.16
+200
+Saturated vapor
+250
+400
+110
+600
+4–24
+Reconsider Prob. 4–23. Using EES (or other)
+software, determine the missing properties of
+water. Repeat the solution for refrigerant-134a, refrigerant-22,
+and ammonia.
+4–25E
+Complete this table for H2O:
+T, °F
+P, psia
+u, Btu/lbm
+Phase description
+300
+782
+40
+Saturated liquid
+500
+120
+400
+400
+4–26E
+Reconsider Prob. 4–25E. Using EES (or other)
+software, determine the missing properties of
+water. Repeat the solution for refrigerant-134a, refrigerant-22,
+and ammonia.
+4–27
+Complete this table for H2O:
+T, °C
+P, kPa
+h, kJ/kg
+x
+Phase description
+200
+0.7
+140
+1800
+950
+0.0
+80
+500
+800
+3162.2
+4–28
+Complete this table for refrigerant-134a:
+T, °C
+P, kPa
+v, m3/kg
+Phase description
+8
+320
+30
+0.015
+180
+Saturated vapor
+80
+600
+4–29
+Complete this table for refrigerant-134a:
+T, °C
+P, kPa
+u, kJ/kg
+Phase description
+20
+95
+12
+Saturated liquid
+400
+300
+8
+600
+4–30E
+Complete this table for refrigerant-134a:
+T, °F
+P, psia
+h, Btu/lbm
+x
+Phase description
+80
+78
+15
+0.6
+10
+70
+180
+129.46
+110
+1.0
+4–31
+A piston–cylinder device contains 0.85 kg of refriger-
+ant-134a at 10°C. The piston that is free to move has a
+mass of 12 kg and a diameter of 25 cm. The local atmos-
+pheric pressure is 88 kPa. Now, heat is transferred to refriger-
+ant-134a until the temperature is 15°C. Determine (a) the
+final pressure, (b) the change in the volume of the cylinder,
+and (c) the change in the enthalpy of the refrigerant-134a.
+FIGURE P4–31
+4–32E
+One pound-mass of water ﬁlls a 2.29-ft 3 rigid con-
+tainer at an initial pressure of 250 psia. The container is then
+cooled to 100F. Determine the initial temperature and ﬁnal
+pressure of the water.
+FIGURE P4–32E
+4–33
+One kilogram of R-134a ﬁlls a 0.14-m 3 weighted
+piston-cylinder device at a temperature of –26.4C. The con-
+tainer is now heated until the temperature is 100C. Deter-
+mine the ﬁnal volume of the R-134a.
+Answer: 0.3014 m 3
+4–34
+One kilogram of water vapor at 200 kPa ﬁlls the
+1.1989-m 3 left chamber of a partitioned system shown in
+Fig. P4–34. The right chamber has twice the volume of the
+left and is initially evacuated. Determine the pressure of the
+water after the partition has been removed and enough heat
+has been transferred so that the temperature of the water 
+is 3C.
+H2O
+250 psia
+1 lbm
+2.29 ft3
+Q
+R-134a
+0.85 kg
+–10°C
+Q
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+155
+© The McGraw−Hill 
+Companies, 2008
+150
+|
+Introduction to Thermodynamics and Heat Transfer
+FIGURE P4–41
+4–42
+100-kg of R-134a at 200 kPa are contained in a
+piston-cylinder device whose volume is 12.322 m 3. The pis-
+ton is now moved until the volume is one-half its original
+size. This is done such that the pressure of the R-134a does
+not change. Determine the ﬁnal temperature and the change
+in the total internal energy of the R-134a.
+4–43
+The spring-loaded piston-cylinder device shown in
+Fig. P4–43 is ﬁlled with 0.5 kg of water vapor that is initially
+at 4 MPa and 400C. Initially, the spring exerts no force
+against the piston. The spring constant in the spring force
+relation F  kx is k  0.9 kN/cm and the piston diameter is
+D  20 cm. The water now undergoes a process until its vol-
+ume is one-half of the original volume. Calculate the ﬁnal
+temperature and the speciﬁc enthalpy of the water.
+Answers:
+220C, 1721 kJ/kg
+FIGURE P4–43
+4–44E
+The atmospheric pressure at a location is usually
+specified at standard conditions, but it changes with the
+weather conditions. As the weather forecasters frequently
+state, the atmospheric pressure drops during stormy weather
+and it rises during clear and sunny days. If the pressure dif-
+ference between the two extreme conditions is given to be 0.3
+in of mercury, determine how much the boiling temperatures
+of water will vary as the weather changes from one extreme
+to the other.
+Fluid
+D
+Spring
+R-134a
+300 kPa
+10 kg
+14 L
+Q
+FIGURE P4–34
+4–35E
+One pound-mass of water ﬁlls a 2.3615-ft 3 weighted
+piston-cylinder device at a temperature of 400F. The piston-
+cylinder device is now cooled until its temperature is 100F.
+Determine the ﬁnal pressure of water, in psia, and the vol-
+ume, in ft 3.
+Answers: 200 psia, 0.01613 ft 3
+4–36
+Ten kilograms of R-134a ﬁll a 1.595-m 3 weighted
+piston-cylinder device at a temperature of –26.4C. The con-
+tainer is now heated until the temperature is 100C. Deter-
+mine the ﬁnal volume of the R-134a.
+FIGURE P4–36
+4–37
+What is the speciﬁc internal energy of water at 50 kPa
+and 200C?
+4–38
+What is the speciﬁc volume of water at 5 MPa
+and 100C? What would it be if the incompressible-
+liquid approximation is used? Determine the accuracy of this
+approximation.
+4–39E
+One pound-mass of water ﬁlls a container whose
+volume is 2 ft 3. The pressure in the container is 100 psia.
+Calculate the total internal energy and enthalpy in the con-
+tainer.
+Answers: 661 Btu, 698 Btu
+4–40
+Three kilograms of water in a container have a pres-
+sure of 100 kPa and temperature of 360C. What is the vol-
+ume of this container?
+4–41
+10-kg of R-134a at 300 kPa ﬁlls a rigid container
+whose volume is 14 L. Determine the temperature and total
+enthalpy in the container. The container is now heated until
+the pressure is 600 kPa. Determine the temperature and total
+enthalpy when the heating is completed.
+R-134a
+–26.4°C
+10 kg
+1.595 m3
+Q
+Water
+1 kg
+1.1989 m3
+200 kPa
+Evacuated
+
+Çengel: Introduction to 
+Thermodynamics and Heat 
+Transfer, Second Edition
+I. Thermodynamics
+4. Properties of Pure 
+Substances
+156
+© The McGraw−Hill 
+Companies, 2008
+Chapter 4
+|
+151
+4–45
+A person cooks a meal in a 30-cm-diameter pot that is
+covered with a well-fitting lid and lets the food cool to the
+room temperature of 20°C. The total mass of the food and the
+pot is 8 kg. Now the person tries to open the pan by lifting
+the lid up. Assuming no air has leaked into the pan during
+cooling, determine if the lid will open or the pan will move
+up together with the lid.
+4–46
+Water is boiled at 1 atm pressure in a 25-cm-internal-
+diameter stainless steel pan on an electric range. If it is
+observed that the water level in the pan drops by 10 cm in 
+45 min, determine the rate of heat transfer to the pan.
+4–47
+Repeat Prob. 4–46 for a location at 2000-m elevation
+where the standard atmospheric pressure is 79.5 kPa.
+4–48
+Saturated steam coming off the turbine of a steam
+power plant at 30°C condenses on the outside of a 3-cm-
+outer-diameter, 35-m-long tube at a rate of 45 kg/h. Deter-
+mine the rate of heat transfer from the steam to the cooling
+water flowing through the pipe.
+4–49
+Water in a 5-cm-deep pan is observed to boil at 98°C.
+At what temperature will the water in a 40-cm-deep pan boil?
+Assume both pans are full of water.
+4–50
+Water is being heated in a vertical piston–cylinder
+device. The piston has a mass of 20 kg and a cross-sectional
+area of 100 cm2. If the local atmospheric pressure is 100 kPa,
+determine the temperature at which the water starts boiling.
+4–51
+A rigid tank with a volume of 2.5 m3 contains 15 kg
+of saturated liquid–vapor mixture of water at 75°C. Now the
+water is slowly heated. Determine the temperature at which
+the liquid in the tank is completely vaporized. Also, show the
+process on a T-v diagram with respect to saturation lines.
+Answer: 187.0°C
+4–52
+A rigid vessel contains 2 kg of refrigerant-134a at 
+800 kPa and 120°C. Determine the volume of the vessel and
+the total internal energy.
+Answers: 0.0753 m3, 655.7 kJ
+4–53
+A 0.5-m3 vessel contains 10 kg of refrigerant-134a at
+20°C. Determine (a) the pressure, (b) the total internal
+energy, and (c) the volume occupied by the liquid phase.
+Answers: (a) 132.82 kPa, (b) 904.2 kJ, (c) 0.00489 m3
+4–54
+A piston–cylinder device contains 0.1 m3 of liq-
+uid water and 0.9 m3 of water vapor in equilib-
+rium at 800 kPa. Heat is transferred at constant pressure until
+the temperature reaches 350°C.
+(a)
+What is the initial temperature of the water?
+(b)
+Determine the total mass of the water.
+(c)
+Calculate the final volume.
+(d)
+Show the process on a P-v diagram with respect to 
+saturation lines.
+FIGURE P4–54
+4–55
+Reconsider Prob. 4–54. Using EES (or other)
+software, investigate the effect of pressure on the
+total mass of water in the tank. Let the pressure vary from 
+0.1 MPa to 1 MPa. Plot the total mass of water against pres-
+sure, and discuss the results. Also, show the process in Prob.
+4–54 on a P-v diagram using the property plot feature of EES.
+4–56E
+Superheated water vapor at 180 psia and 500°F is
+allowed to cool at constant volume until the temperature
+drops to 250°F. At the final state, determine (a) the pressure,
+(b) the quality, and (c) the enthalpy. Also, show the process
+on a T-v diagram with respect to saturation lines.
+Answers:
+(a) 29.84 psia, (b) 0.219, (c) 426.0 Btu/lbm
+4–57E
+Reconsider Prob. 4–56E. Using EES (or other)
+software, investigate the effect of initial pres-
+sure on the quality of water at the final state. Let the pressure
+vary from 100 psi to 300 psi. Plot the quality against initial
+pressure, and discuss the results. Also, show the process in
+Prob. 4–56E on a T-v diagram using the property plot feature
+of EES.
+4–58
+A 0.3-m3 rigid vessel initially contains saturated 
+liquid–vapor mixture of water at 150°C. The water is now
+heated until it reaches the critical state. Determine the mass
+of the liquid water and the volume occupied by the liquid at
+the initial state.
+Answers: 96.10 kg, 0.105 m3
+4–59
+Determine the specific volume, internal energy, and
+enthalpy of compressed liquid water at 100°C and 
+15 MPa using the saturated liquid approximation. Compare
+these values to the ones obtained from the compressed liquid
+tables.
+4–60
+Reconsider Prob. 4–59. Using EES (or other)
+software, determine the indicated properties of
+compressed liquid, and compare them to those obtained using
+the saturated liquid approximation.
+4–61
+A piston–cylinder device contains 0.8 kg of steam at
+300°C and 1 MPa. Steam is cooled at constant pressure until
+one-half of the mass condenses.
+P = 800 kPa
+H2O
+Q
+

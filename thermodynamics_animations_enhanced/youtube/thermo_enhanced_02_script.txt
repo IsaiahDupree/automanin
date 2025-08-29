@@ -1,0 +1,23 @@
+[00:00]
+Hey thermodynamics enthusiasts, today we're diving deep into an exciting topic: Calculating power output of hydraulic turbines. Picture towering dams, controlling massive volumes of water, spin turbines, generating electricity. All that power, and we're about to find out how it's quantified.
+
+[00:15]
+Let's consider a real-world example, akin to how water boils and turns into steam. Imagine the water behind a dam as a giant pot of boiling water, the steam being the water flow, and the lid as the turbines. The faster they spin, the more power is generated. This is similar to the phase changes in the Properties of Pure Substances chapter.
+
+[00:30]
+So, how do we calculate this power? Look at the flow rate of water and the turbine's efficiency. It's like how efficiently your refrigerator cools your food - the more efficient, less power it uses.
+
+[00:43]
+Now, roll up your sleeves. Here's the formula you need: Power (P)= Density(P) x Gravitational acceleration(g) x Height(h) x Flow rate(Q) x Efficiency(η). Cozy up with your steam tables and property relationships, and remember water density is 1000 kg/m^3, gravitational acceleration is 9.81 m/s^2, and translate the height into meters.
+
+[01:00]
+Plug your numbers in, and voila! That's how you derive the power output of a hydroelectric dam's turbines. However, remember no turbine is 100% efficient - because, well, even your refrigerator isn't completely efficient, right? 
+
+[01:15]
+In short, hydraulic turbines generate power similar to our everyday thermodynamics examples. The process is much more than water turning wheel. It involves steam tables and property relationships, calculations, and real-world effective parameters.
+
+[01:27]
+So, the next time you drive past a massive hydroelectric dam on a road trip, you'll know more about the power it's generating. Keep applying principles of thermodynamics you've learned here and the mundane details of your daily life. Keep learning, stay curious!
+
+[01:41]
+That wraps up today’s lesson on Calculating power output of hydraulic turbines. Join us next time as we explore more fascinating thermodynamics concepts.

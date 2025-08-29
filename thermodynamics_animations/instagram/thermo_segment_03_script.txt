@@ -1,0 +1,26 @@
+(00:00-00:04)
+"Hello everyone, welcome back! Let's dive into the world of thermodynamics and discuss the fascinating properties of pure substances."
+ 
+(00:05-00:12)
+"Did you know the car you drive may contribute quite drastically to global CO2 emissions? That's right, just like the steam from your morning coffee or the refrigerant in your air conditioning"
+ 
+(00:13-00:23)
+"All these substances have properties that when, heated or cooled, result in changes in our environment. In automobiles, the process of burning fuel leads to the emission of greenhouse gases, including CO2."
+ 
+(00:24-00:34)
+"Let's say you've been driving a small car and decide to upgrade to a gas guzzler. Due to the larger engine and decreased fuel efficiency, your new ride will certainly emit much more CO2 into the atmosphere."
+ 
+(00:35-00:44)
+"But how do we measure the increase? This revolves around the principles of thermodynamics - regarding energy, heat and work, and how they affect the properties of substances."
+ 
+(00:45-00:52)
+"In our case, understanding how CO2 emissions rise with a higher fuel consumption. Carbon, present in the fuel, combines with oxygen in the air during combustion"
+ 
+(00:53-01:05)
+"forming carbon dioxide. So, the more fuel you burn due to your car's larger engine or poorer fuel efficiency, the more CO2 you'll contribute to our ever-warming planet, just like adding more logs to a fire!"
+ 
+(01:06-01:15)
+"This basic rule of thermodynamics, where energy balance influences the properties of substances, directly impacts our daily lives, our cars and yes, even our choice of transportation!"
+ 
+(01:16-01:20)
+"Thanks for joining us in this brief journey into the properties of pure substances. And remember, choose wisely, our planet depends on it."

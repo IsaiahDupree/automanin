@@ -1,0 +1,14 @@
+{
+  "title": "Compressed Liquid and Saturated Liquid Concepts",
+  "content": "Understanding the difference between 'compressed liquid' (not about to vaporize) and 'saturated liquid' (about to vaporize) in the context of a piston-cylinder device.",
+  "markdown_content": " approaches zero, thus preventing the molecules from piling up on top of each other. Even though the molecules in a\nsolid cannot move relative to each other, they continually oscillate about\ntheir equilibrium positions. The velocity of the molecules during these oscillations depends on the temperature. At sufficiently high temperatures, the\nvelocity (and thus the momentum) of the molecules may reach a point\nwhere the intermolecular forces are partially overcome and groups of molecules break away (Fig. 4–5). This is the beginning of the melting process.\nThe molecular spacing in the **liquid** phase is not much different from that\nof the solid phase, except the molecules are no longer at fixed positions relative to each other and they can rotate and translate freely. In a liquid, the\nintermolecular forces are weaker relative to solids, but still relatively strong\ncompared with gases. The distances between molecules generally experience a slight increase as a solid turns liquid, with wate",
+  "content_type": "concept",
+  "key_concepts": [
+    "compressed liquid",
+    "saturated liquid",
+    "piston-cylinder device"
+  ],
+  "equations": [],
+  "difficulty_level": "intermediate",
+  "estimated_video_duration": 60
+}

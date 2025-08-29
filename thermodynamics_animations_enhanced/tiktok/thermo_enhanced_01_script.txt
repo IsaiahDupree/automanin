@@ -1,0 +1,15 @@
+(3, 2, 1, Action!)
+
+Hey budding scientists! Today, we dive deep into the steamy world of thermodynamics; specifically exploring energy, its transfer, and general analysis. Imagine water boiling, turning from a liquid into steam. That, my friends, is phase change, and it's all about energy transfer and states of matter.
+
+Now, everything around us, your phone, that cup of coffee, the air around you, exist in different phases; solid, liquid or gas. These are states of matter. And how they change - like water to steam - depends upon certain saturation properties. Too deep? Think about the water reaching the boiling point of 100 degrees Celcius. It's saturated, ready to become steam. This is based on its saturation properties. 
+
+But how do we calculate and understand these properties? By using these cool tools scientists invented, known as 'steam tables' and 'property relationships'. Like a cookbook for physicists, they provide all the key ingredients we need to understand how energy behaves!
+
+Take a steam engine; it uses heat to turn water into steam, and then coverts that steam's energy into mechanical work. That's energy transfer and analysis applied!
+
+Or consider a refrigerator, which works contrary to a steam engine. It absorbs heat from inside, making it cooler while releasing heat outside. Again, Energy Transfer!
+
+To recap, every form of matter has energy, and how this energy changes and transfers is the heart of thermodynamics, and vital to much of the technology we use everyday! Isn't thermodynamics just steamy and cool?
+
+Remember to keep asking questions and stay curious. Rock that science swag. Until next time, stay tuned!

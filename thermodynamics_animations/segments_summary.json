@@ -1,0 +1,283 @@
+{
+  "chapter_title": "Properties of Pure Substances",
+  "total_segments": 24,
+  "segments": [
+    {
+      "index": 1,
+      "content_type": "concept",
+      "key_concepts": [
+        "Energy conversion",
+        "Environmental pollution",
+        "Primary pollutants"
+      ],
+      "difficulty": "intermediate",
+      "duration": 60,
+      "preview": "Energy conversion processes can often lead to production of pollutants. Primary pollutants such as c..."
+    },
+    {
+      "index": 2,
+      "content_type": "example",
+      "key_concepts": [
+        "Hydraulic turbines",
+        "Power generation",
+        "Flow rate"
+      ],
+      "difficulty": "advanced",
+      "duration": 70,
+      "preview": "The water behind the Hoover Dam can generate significant power when passed through hydraulic turbine..."
+    },
+    {
+      "index": 3,
+      "content_type": "example",
+      "key_concepts": [
+        "Emission",
+        "Greenhouse gases",
+        "CO2 production"
+      ],
+      "difficulty": "intermediate",
+      "duration": 80,
+      "preview": "Different cars can significantly impact the amount of CO2 produced. The problem demonstrates how to ..."
+    },
+    {
+      "index": 4,
+      "content_type": "example",
+      "key_concepts": [
+        "Carbon footprint",
+        "NOx emissions",
+        "Energy consumption"
+      ],
+      "difficulty": "advanced",
+      "duration": 90,
+      "preview": "A household's energy consumption contributes to carbon and NOx emissions. The problem illustrates ho..."
+    },
+    {
+      "index": 5,
+      "content_type": "example",
+      "key_concepts": [
+        "Renewable energy",
+        "Wind power",
+        "Energy conversion"
+      ],
+      "difficulty": "advanced",
+      "duration": 90,
+      "preview": "Wind power is an important renewable energy source, as it is cost-effective and does not produce har..."
+    },
+    {
+      "index": 6,
+      "content_type": "example",
+      "key_concepts": [
+        "Energy transfer",
+        "Power calculations"
+      ],
+      "difficulty": "intermediate",
+      "duration": 60,
+      "preview": "Explores the calculation needed to determine the power required to pump water from a well into a sto..."
+    },
+    {
+      "index": 7,
+      "content_type": "example",
+      "key_concepts": [
+        "Energy generation",
+        "Efficiency"
+      ],
+      "difficulty": "intermediate",
+      "duration": 90,
+      "preview": "Provides an example of calculating the electric power output generated in a hydroelectric power plan..."
+    },
+    {
+      "index": 8,
+      "content_type": "example",
+      "key_concepts": [
+        "Energy systems comparison",
+        "Cost-effectiveness"
+      ],
+      "difficulty": "beginner",
+      "duration": 85,
+      "preview": "Demonstrates decision-making for selecting the most cost-effective home heating system, considering ..."
+    },
+    {
+      "index": 9,
+      "content_type": "example",
+      "key_concepts": [
+        "Work calculations",
+        "Energy transfer",
+        "Spring compression"
+      ],
+      "difficulty": "advanced",
+      "duration": 80,
+      "preview": "Explains the calculation of work required to compress a spring, using a given formula and the scenar..."
+    },
+    {
+      "index": 10,
+      "content_type": "example",
+      "key_concepts": [
+        "Environmental impact",
+        "Energy consumption",
+        "Lead emission"
+      ],
+      "difficulty": "intermediate",
+      "duration": 60,
+      "preview": "Explains the environmental impact of lead emitted from cars using leaded gasoline, by calculating th..."
+    },
+    {
+      "index": 11,
+      "content_type": "example",
+      "key_concepts": [
+        "Energy production",
+        "Pump-turbine"
+      ],
+      "difficulty": "intermediate",
+      "duration": 70,
+      "preview": "An entrepreneur plans to use cheap night-time power to pump water to a reservoir 40 m above a lake, ..."
+    },
+    {
+      "index": 12,
+      "content_type": "example",
+      "key_concepts": [
+        "Chemical reactions",
+        "Mass flow rate calculation"
+      ],
+      "difficulty": "advanced",
+      "duration": 90,
+      "preview": "Calculating the mass flow rate of sulfur and sulfurous acid in a diesel engine's exhaust, operating ..."
+    },
+    {
+      "index": 13,
+      "content_type": "example",
+      "key_concepts": [
+        "Energy storage",
+        "Vehicle propulsion"
+      ],
+      "difficulty": "advanced",
+      "duration": 80,
+      "preview": "Air compressed into tanks could potentially be used to power vehicles. This segment examines the max..."
+    },
+    {
+      "index": 14,
+      "content_type": "concept",
+      "key_concepts": [
+        "Pure substances",
+        "Phase changes",
+        "Molecular structure"
+      ],
+      "difficulty": "beginner",
+      "duration": 90,
+      "preview": "This segment discusses the concept of a pure substance and its significance in thermodynamics. Diffe..."
+    },
+    {
+      "index": 15,
+      "content_type": "concept",
+      "key_concepts": [
+        "Intermolecular bonds",
+        "Strength of bonds",
+        "Molecular phenomena"
+      ],
+      "difficulty": "intermediate",
+      "duration": 80,
+      "preview": "A brief overview of the molecular phenomena involved in each phase of a substance. Discusses how int..."
+    },
+    {
+      "index": 16,
+      "content_type": "concept",
+      "key_concepts": [
+        "Solid state of matter",
+        "Liquid state of matter",
+        "Gas state of matter"
+      ],
+      "difficulty": "intermediate",
+      "duration": 60,
+      "preview": "In a solid state, molecules are at relatively fixed positions while in a liquid state, molecules can..."
+    },
+    {
+      "index": 17,
+      "content_type": "concept",
+      "key_concepts": [
+        "Compressed liquid state",
+        "Saturated liquid state",
+        "Phase-change process"
+      ],
+      "difficulty": "intermediate",
+      "duration": 70,
+      "preview": "Consider a device containing liquid at normal conditions, as heat is transferred, temperature raises..."
+    },
+    {
+      "index": 18,
+      "content_type": "concept",
+      "key_concepts": [
+        "Saturated vapor state",
+        "Superheated vapor state",
+        "Phase-change process"
+      ],
+      "difficulty": "intermediate",
+      "duration": 80,
+      "preview": "When boiling begins, temperature remains constant until the liquid is completely vaporized resulting..."
+    },
+    {
+      "index": 19,
+      "content_type": "concept",
+      "key_concepts": [
+        "Saturation Temperature",
+        "Saturation Pressure"
+      ],
+      "difficulty": "beginner",
+      "duration": 60,
+      "preview": "Water boils at 100°C at 1 atm pressure, this temperature is referred as 'Saturation Temperature'. Th..."
+    },
+    {
+      "index": 20,
+      "content_type": "example",
+      "key_concepts": [
+        "Real-life implication of phase change"
+      ],
+      "difficulty": "beginner",
+      "duration": 50,
+      "preview": "In real life situations, generally, we consider water as liquid water and steam as water vapor but i..."
+    },
+    {
+      "index": 21,
+      "content_type": "concept",
+      "key_concepts": [
+        "Saturation Temperature",
+        "Saturation Pressure",
+        "Phase Change"
+      ],
+      "difficulty": "intermediate",
+      "duration": 60,
+      "preview": "Saturation temperature (Tsat) is the temperature at which a pure substance changes phase at a given ..."
+    },
+    {
+      "index": 22,
+      "content_type": "example",
+      "key_concepts": [
+        "Boiling Point",
+        "Pressure Cooker"
+      ],
+      "difficulty": "beginner",
+      "duration": 45,
+      "preview": "A substance will boil at a higher temperature at higher pressures. This principle is used in pressur..."
+    },
+    {
+      "index": 23,
+      "content_type": "concept",
+      "key_concepts": [
+        "Latent Heat",
+        "Phase Change"
+      ],
+      "difficulty": "intermediate",
+      "duration": 60,
+      "preview": "Latent heat refers to the energy absorbed or released during a phase-change process. It comes in dif..."
+    },
+    {
+      "index": 24,
+      "content_type": "example",
+      "key_concepts": [
+        "Tsat and Psat Dependence",
+        "Temperature Control",
+        "Practical Applications"
+      ],
+      "difficulty": "intermediate",
+      "duration": 80,
+      "preview": "The dependence of Tsat and Psat allows control of the boiling temperature of a substance by simply a..."
+    }
+  ]
+}

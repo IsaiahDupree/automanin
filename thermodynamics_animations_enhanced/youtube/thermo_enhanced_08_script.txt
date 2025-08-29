@@ -1,0 +1,11 @@
+[00:00] Hey there, fellow learners! Have you ever wondered why a substance like water can be ice, liquid, or steam under different conditions? This magic of transformation implies the phases of a pure substance: solid, liquid, and gas.
+
+[00:10] With each phase change, the substance's molecular arrangement changes, but it remains homogeneous, meaning it's the same throughout. Like sugar melting into your hot cup of coffee, its molecules smoothly distribute, creating uniform sweetness. 
+
+[00:20] In thermodynamics, these phase changes are critical in understanding things like steam engines or your refrigerator at home. Example- to keep the fridge cold, liquid refrigerant absorbs heat from inside and turns into gas, a phase change.
+
+[00:30] Dig deeper, and you'll discover terms like saturation properties or steam tables. They help us to describe these phases better and determine how much energy it takes for a substance to switch between them.
+
+[00:40] Thermodynamics is a realm where science meets daily life. So next time when you see your water boiling for that perfect cup of tea, take a moment to appreciate these incredible phase changes. Make sure to stay curious and keep exploring!
+
+[00:50] This is your study buddy, signing off. Happy learning!

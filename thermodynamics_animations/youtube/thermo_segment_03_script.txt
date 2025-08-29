@@ -1,0 +1,33 @@
+(Starts with upbeat music.)
+
+Narrator: "Hey, learners out there! Have you ever wondered about the impact your car can have on the environment? Well, heat up your engines because today we're diving into an exciting aspect of Thermodynamics. Yep, you heard it right — the properties of pure substances — and here's the twist: we're talking about cars!"
+
+(Sounds of cars revving.)
+
+Narrator: "Everything around us — whether it's the steam brewing your coffee, the water filling your bathtub, or the refrigerants keeping your food fresh — exhibits certain thermodynamic properties that we can measure. And this extends to our cars too!"
+
+(Transition Sound Effect.)
+
+Narrator: "Cars of different models don't just vary in looks and performance — oh no, no, no — they also significantly affect the amount of carbon dioxide, or CO2, produced. And CO2 is a greenhouse gas that contributes to climate change."
+
+(Sounds of cars whizzing past.)
+
+Narrator: "So, let's imagine a scenario. Suppose you're switching from a lower emission car, maybe a shiny Hybrid, to a more conventional, petrol-guzzling monster. This switch could potentially expel more CO2 into our atmosphere."
+
+(Pause.)
+
+Narrator: "But how much more, you ask? Well, understanding the specific properties of the substances involved — namely the type of fuel — can help us calculate this increase."
+
+(Mystery sound effect.)
+
+Narrator: "Whether you're a car enthusiast or an eco-warrior, understanding this aspect of thermodynamics is critical. And that's what we aim to teach you."
+
+(Soft transition.)
+
+Narrator: "Stay tuned to our next video where we'll use thermodynamic equations and measurements to calculate the real implications of the switch. But for now, start revving your brain's engine, and think about the ways our everyday choices impact the world around us."
+
+(Outro Music.)
+
+Narrator: "Until next time, keep asking questions and let's all gear up to learn more about the amazing world of Thermodynamics. Bye for now, learners!"
+
+(End music fading out.)

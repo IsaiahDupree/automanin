@@ -1,0 +1,26 @@
+(0:00-0:02)
+[Opening] "Hey there, Thermodynamics Explorers! 🌡️💨
+
+(0:03-0:09)
+Do you ever wonder what makes ice solid, water flow, or steam rise? It's all about the behavior of tiny particles- molecules.
+
+(0:10-0:17)
+In a solid state, like ice, molecules are tightly packed together, hardly moving around, as if locked in a really tight group hug.
+
+(0:18-0:23)
+Heat that ice, what happens? It melts into a liquid. Now the molecules have more energy, and get to move around.
+
+(0:24-0:30)
+More heat, and the water starts to boil! We've now transformed it into gas. The molecules are really excited, dancing all around !
+
+(0:31-0:38)
+This phenomenon of moving from solid to liquid to gas is called phase change and it's fundamental in understanding how things like steam engines or refrigerators work.
+
+(0:39-0:45)
+Ever heard of steam tables? They are simply data tables that let us know the properties of water at different temperatures.
+
+(0:46-0:52)
+All these phase changes, and the properties involved, are essential in the world of thermodynamics, influencing engines, cooling systems, and so much more.
+
+(0:53-0:60)
+Remember, next time you watch water boil or ice melt, you are seeing thermodynamics at play. Until next time, stay curious, explorers!"

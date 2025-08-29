@@ -1,0 +1,38 @@
+(Opening slide shows a well, a storage tank, and a pump.)
+
+0:01-0:05
+Narrator: "Hey everyone, we're diving into the fascinating world of thermodynamics today. Let's picture you need to pump water from a deep well into a storage tank. 
+
+(Slide showing well depth and tank height with water flowing from well to tank.)
+
+0:06-0:15
+Narrator: "Our well is 200 feet deep and the storage tank is located at a 100 feet height. We need to pump 200 gallons of water per minute. Now, how much power will be required for this operation?"
+
+(Animation shows power being exerted.)
+
+0:16-0:25
+Narrator: "Thermodynamics to the rescue! To calculate the power requirement, we must understand energy transfer. In other words, how energy is moving from one place to another or from one form to another."
+
+(Visual shows hot steam turning into cold water.)
+
+0:26-0:35
+Narrator: "Just like how steam releasing its heat becomes water or refrigerants absorbing heat to become gas. Thermodynamics is always at work!"
+
+(Convincing infographic showing energy transfer.)
+
+0:36-0:45
+Narrator: "So if energy is being transferred from the pump to the water in our well-storage tank system, we can calculate it and find out the corresponding power."
+
+(Demonstration of Power calculation.)
+
+0:46-0:55
+Narrator: "Simple right? So next time you see a well, or even your water heater at home, think about Thermodynamics. And remember, Energy is never lost, it's always transferred."
+
+(Closing Slide represents the well, storage tank, pump, and energy transfer.)
+
+0:56-1:00
+Narrator: "Stay curious, keep learning, and we will meet next time to explore more unbelievable wonders of science."
+
+(End screen shows Instagram handle and logo.)
+
+(Fades out with pumped-up music.)

@@ -1,0 +1,47 @@
+(Timer starts, a catchy tune begins)
+
+Narrator: "Hey there, yes YOU, scrolling through Tik Tok, let’s talk about your household's contribution to global emissions. You may think 'I'm just one person,' but that energy consumption adds up!"
+
+(Fast clip of lights being turned on, air conditioners, computers, cars starting)
+
+Narrator: "From flipping on a switch to starting your car, it all creates something called a carbon footprint... And NOx emissions."
+
+(Simple animation of footprint appearing, surrounded by CO2 and NOx molecules)
+
+Narrator: "Now, you might be wondering… what's this got to do with thermodynamics?"
+
+(Shift to a simple, fun diagram of an energy transformation)
+
+Narrator: "It’s simple. When we use energy, we transform it from one form to another. Picture heating water on a stove. That heat energy transforms the water into steam. That’s thermodynamics."
+
+(Steam appears over a hot pot of water)
+
+Narrator: "What isn't as lovely is the pollutants that are released in the process."
+
+(Animation of pollutants emanating from the two cars, house)
+
+Narrator: "Let's take an average two-car household. Ever wondered how much carbon and NOx such a household emits? Let's do the math."
+
+(Onscreen, we see fast-forward workings of the calculation)
+
+Narrator: "Once we know our combined energy consumption, we can convert this into a measure of pollutants. For each unit of energy consumed, a specific quantity of carbon and NOx is produced."
+
+(Carbon and NOx numbers appearing and counting)
+
+Narrator: "Boom! The total quantity of these pollutants is your thermodynamic footprint!"
+
+(A cute animation of a digital footprints appears filled with CO2 and NOx molecules)
+
+Narrator: "So next time you turn on a light or start your car, remember, your energy usage has a wider impact."
+
+(Onscreen, a 'TURN OFF THE LIGHTS' slogan appears)
+
+Narrator: "But don’t fret! We can all do small things to lower our carbon footprint! Be mindful of your energy usage – it not only saves you money, it helps the planet too." 
+
+('Running man challenge' dance to the slogan “Save Energy, Save the Planet”)
+
+Narrator: "Till next time, planet savers. Keep thinking big and living sustainably."
+
+(End screen: "#ThinkBig #LiveSustainably")
+
+(Beat ends, Timer runs out)
