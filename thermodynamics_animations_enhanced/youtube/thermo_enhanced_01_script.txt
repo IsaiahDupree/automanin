@@ -1,0 +1,20 @@
+[00:00]
+"Hi there learners! Let's dive into the fascinating world of thermodynamics and explore the concepts of energy, energy transfer, and energy analysis.
+
+[00:06]
+Ever boiled a kettle and watched the water turn to steam? That's exactly what we mean by an 'energy transfer'. The heat energy from the stove is transferred to the water, causing it to change state from liquid to gas.
+
+[00:16]
+In thermodynamics, these state changes from solid, to liquid, to gas are known as 'phase changes', and each state of matter has unique 'saturation properties'. Simply, these properties detail the point where a substance can't absorb more energy without changing states - like the boiling point.
+
+[00:33]
+An essential tool in our thermodynamics armor are 'steam tables,' which provide us with a wealth of data about energy properties like temperature, pressure, and specific volume at various stages of water phase transformation.
+
+[00:45]
+Finally, our knowledge of these concepts isn't just academic - they have essential real-world applications! From steam engines to refrigerators, understanding energy transfer and analysis is key to making our modern lifestyle possible. 
+
+[00:59]
+Isn't that fascinating? We've just scratched the surface, stay tuned for more insights into the mesmerizing world of thermodynamics!"
+
+[01:00]
+"See you next time!"

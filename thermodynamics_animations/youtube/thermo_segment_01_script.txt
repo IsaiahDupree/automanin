@@ -1,0 +1,22 @@
+[INTRO - 10 seconds]
+(Animated YouTube video begins with upbeat music)
+"Hey there learners, grab your thinking caps! Today, we're diving deep into the world of thermodynamics, specifically exploring the properties of pure substances!  
+
+[THEME - 15 seconds]
+(Images of various energy conversion processes like power plants, vehicles)
+"But here's the thing – when energy is converted from one form to another, there's often a pretty uninvited guest: pollutants, which can harm our environment. Prime culprits include carbon monoxide, carbon dioxide, and nitrogen oxides. 
+
+[EXAMPLE - 20 seconds]
+(Show steam being emitted from a power plant and then animate the formation of molecules representing CO2 and NOX.)
+"Think of it like this. Let's say you're boiling water to produce steam, an important function in power plants. During this process, energy is converted and… uh oh! Here come those pesky pollutants! Our friendly water has unintentionally invited carbon dioxide and nitrogen oxides to the party". 
+
+[WRAPPING UP - 15 seconds]
+(Show a refrigerator and animation of refrigerants)
+"And it doesn't stop just with steam! Ordinary equipment like refrigerators create these undesirable emissions, too! Stay tuned to learn more about how these processes affect our planet and how we can counteract them. 
+
+[OUTRO - 10 seconds]
+(Outro music)
+"So folks, remember, next time you boil that kettle or open your fridge, think about thermodynamics and the unseen guests! Until next time, keep exploring!" 
+
+[ENDING] (End screen with signature tune)
+"Remember, the world is your classroom… and we'll see you in the next lesson!"

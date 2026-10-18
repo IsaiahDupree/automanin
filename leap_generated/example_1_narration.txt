@@ -1,0 +1,37 @@
+[Opening Scene: A big, colorful playground slide]
+
+Narrator: (Cheerful) Imagine you're at the top of a big, colorful playground slide - you're excited to go down, right? Well, just like the slide, everything in this world changes from one point to another. 
+
+[Scene: A child on top of the slide]
+
+Narrator: (Pauses) And that's where calculus comes in!
+
+[Scene: A book opens revealing a page titled 'Calculus']
+
+Narrator: (Excited) Calculus is a tool that helps us understand how things change. One of the coolest tools in calculus is called a "derivative".
+
+[Scene: The word 'Derivative' appears with a big exclamation mark]
+
+Narrator: (Cheerful) Now, don’t let the word scare you. The derivative is just a way to measure how something changes. 
+
+[Scene: A graph with a curve]
+
+Narrator: (Explaining) For example, if we have a curve on a graph, the derivative can show us how steep or flat the curve is at any point.
+
+[Scene: Different points on the curve highlighted]
+
+Narrator: (Pauses) In other words, it tells you how fast you'd be going down the slide at any point!
+
+[Scene: The child sliding down at different speeds]
+
+Narrator: (Excited) So, if you were sliding down really fast, the derivative would be high. And if you were sliding down really slow, the derivative would be low.
+
+[Scene: A speedometer showing high and low speed]
+
+Narrator: (Pauses) So remember, a derivative in calculus is just a way to measure how things change. It's like a magical tool that tells us 'how fast?' or 'how slow?' something is changing.
+
+[Closing Scene: The child at the bottom of the slide, cheering]
+
+Narrator: (Cheerful) And that, my friends, is the fun of learning about derivatives in calculus. Now go out there and explore the exciting world of change!
+
+[End Scene: Fade out with the word 'Calculus' appearing on screen]

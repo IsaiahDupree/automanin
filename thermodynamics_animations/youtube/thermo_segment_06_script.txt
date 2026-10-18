@@ -1,0 +1,49 @@
+[INTRO]
+
+(SFX: UPBEAT MUSIC FADES IN)
+
+(Narrator)
+
+A warm welcome to all budding engineers out there! Let's dip into an exciting new topic, the properties of pure substances through the fascinating realm of thermodynamics. Ever wondered about the power needed to pump water up from those deep wells into our storage tanks? Well, today's your lucky day!
+
+[TRANSITION]
+
+(SFX: HYDRAULIC PUMP SOUND)
+
+(Narrator)
+
+Imagine a well, a deep one, about 200 feet down below. Much like pulling up a bucket of water tied to a string, pumping water from this depth requires energy. 
+
+But we don't just want it out of the well, right? We want to move it up and further, into a storage tank that's perched 100 feet high. Surely, that's going to take a bit more oomph!
+
+[EXAMPLE]
+
+(SFX: WATER SPLASHES)
+
+(Narrator)
+
+How much more you wonder? Picture pumping this water at a rate of 200 gallons every single minute. That's around 3 bathtubs full of water each minute! Whew! 
+
+Now, your Power, or the rate at which work is done, is what we're going to calculate today.
+
+[EXPLANATION]
+
+(SFX: CALCULATION SOUNDS)
+
+(Narrator)
+
+So, buckle up! The calculation involves Energy transfer, and trust me, it's not as complex as it sounds!  
+
+Remember our friends from other scenarios, steam, water at various temperatures, and refrigerants? The principles we will talk about here apply to these as well, and a myriad of other examples!
+
+[SIGN-OFF]
+
+(SFX: FANFARE MUSIC)
+
+(Narrator)
+
+Now, that’s it for the What. Tune in next for the How - the exciting bit where we dive into the power calculations. So keep your brain engines running, future thermodynamics whizzes! Together, we’ll pump up your knowledge. 
+
+[SFX: MUSIC FADES OUT] 
+
+(End of script)

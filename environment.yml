@@ -1,0 +1,38 @@
+name: manim-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - matplotlib
+  - scipy
+  - sympy
+  - pillow
+  - pyyaml
+  - tqdm
+  - rich
+  - ipython>=8.18.0
+  - setuptools
+  - wheel
+  - pip:
+    - manimgl
+    - addict
+    - appdirs
+    - colour
+    - diskcache
+    - isosurfaces
+    - fontTools
+    - manimpango>=0.6.0
+    - mapbox-earcut
+    - moderngl
+    - moderngl_window
+    - pydub
+    - pygments
+    - PyOpenGL
+    - pyperclip
+    - screeninfo
+    - skia-pathops
+    - svgelements>=1.8.1
+    - validators

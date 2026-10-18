@@ -1,0 +1,39 @@
+[Opening shot: The YouTube screen animates into a lively and welcoming space.]
+
+Narrator: "Hello, enviro scholars! Have you ever wondered what impact your energy consumption at home has on our precious planet? Today, we'll be uncovering the answers through the exciting lens of thermodynamics! Let's talk about the properties of pure substances and how they link to your carbon footprint and NOx emissions.”
+
+Transition screen: Thermodynamics - Properties of Pure Substances
+
+Narrator: “Remember, thermodynamics is the science of energy. Particularly, how it behaves in things like steam, water, or refrigerants."
+
+[Cut to animation: Steam rising from a kettle, water boiling on the stove, cooling system inside a refrigerator]
+
+Narrator: “While it might seem like pure magic when your kettle boils or your fridge cools those drinks, it's really the extraordinary world of thermodynamics in action!”
+
+Transition screen: Carbon footprint & NOx emissions
+
+Narrator: “Okay, grab your calculators, because things are about to go mathematical! Assuming you're part of a typical household with two cars, we'll look at how much carbon and NOx you could be emitting."
+
+[Cut to animation: Representation of a house, with two cars parked outside.]  
+
+Narrator: “Each day, the average two-car household consumes a certain amount of energy. This energy usage, whether it's from heating water, turning on the lights, or cooling your home, contributes to the amount of carbon and NOx - nasty stuff, really - being compounded into our atmosphere.”
+
+[Cut to animation: household appliances contributing to CO2 and NOx emissions.]
+
+Narrator: “Can you imagine that just by living our day-to-day lives, we unknowingly release these pollutants into our environment?”
+
+Transition screen: How to calculate our carbon and NOx emissions?
+
+Narrator: “But hey, no need to hang your head. The first step in reducing our emissions is understanding how much we’re producing. So let's crunch those numbers. Remember, the energy consumed by a household relies on certain factors like energy efficiencies and the type of source fuel.”
+
+[Cut to animation: equations showing how to quantify CO2 and NOx emissions.]
+
+Narrator: “We can calculate the total emissions, identify energy-saving possibilities, and reduce our carbon footprint - together!”
+
+[Closing shot: The screen fills with helpful tips on energy-saving.]
+
+Narrator: “That's all for today, thermodynamics stars! Stay curious, stay green, and remember - every Joule counts!”
+
+[Screen fades out with an encouraging message: "Let's reduce our carbon footprint together - start today!"]
+
+Narrator: "See you in the next video!"

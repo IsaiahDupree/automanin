@@ -1,0 +1,23 @@
+[0:00-0:05]
+Hey folks, ever wondered why water boils at 100 degrees Celsius, not a degree more or less? Welcome to the incredible world of phase changes in thermodynamics! 
+
+[0:05-0:10]
+Let’s say you're cooking pasta, the heat from the stove changes water from a liquid into steam. This is a phase change!
+
+[0:10-0:20]
+In thermodynamics, we study these phase changes in pure substances, like water. When heated, water reaches a state where it exists as both liquid and vapor, a point we call liquid-vapor equilibrium.
+
+[0:20-0:25]
+But does water always boil at 100 degrees? Not really! Here's where our handy steam tables come in to play to tell us the saturation properties. 
+
+[0:25-0:33]
+Saturation temperature is the boiling point of water at different pressures. Increase the pressure and you’ll need more heat to form steam! This is why pressure cookers cook faster!
+
+[0:33-0:43]
+Just as heat turns water into steam, removing heat may turn it back into a liquid. Think of your fridge! It uses the same principle to cool your food, but in reverse – it removes the heat, causing a change from vapor to liquid.
+
+[0:43-0:50]
+So whether it's water boiling for your pasta, steam running a locomotive, or your refrigerator cooling down your favorite drinks, phase change is an essential part of our daily life.
+
+[0:50-0:60]
+Thermodynamics is everywhere! Keep exploring, and maybe next time you boil water, you'll see it not just as cooking but a marvel of thermodynamics. Stay curious, folks!

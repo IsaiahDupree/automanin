@@ -1,0 +1,1 @@
+# AutoManin package root
